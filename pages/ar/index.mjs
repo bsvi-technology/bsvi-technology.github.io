@@ -139,27 +139,6 @@ const body = `
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap">
-    <div class="grid g2" style="align-items:start;gap:clamp(24px,4vw,56px)">
-      <div class="reveal">
-        <p class="eyebrow">04 — الشركة</p>
-        <h2 style="margin-top:16px">شركة مستقلة تبني أدوات تُستخدم فعلًا</h2>
-        <p class="lede" style="margin-top:18px">BSVI Technology تبني أنظمة إدارة وذكاء أعمال وبرامج يومية. المنهج مبني على إطار BSVI، وهو إطار منشور كبحث بيربط بين مؤشرات الأداء والربحية والقرار. PVM هو تطبيق الإطار على المؤسسات متعددة الفروع، وLina تطبيقه على قرار بسيط ومتكرر في كل بيت.</p>
-        <div class="btn-row" style="margin-top:26px">
-          <a class="btn btn-line" href="about.html">اقرأ عن الشركة والمنهج ${arrow}</a>
-        </div>
-      </div>
-      <ul class="checks reveal">
-        <li><span class="tick"></span><span>إطار BSVI منشور على Zenodo كمسودة بحثية، ولم يُراجع من النظراء بعد.</span></li>
-        <li><span class="tick"></span><span>PVM بيئة تجريبية كاملة: 18 فرعًا في 9 محافظات.</span></li>
-        <li><span class="tick"></span><span>Lina مجاني بالكامل، بدون إعلانات، ويشتغل أوفلاين.</span></li>
-        <li><span class="tick"></span><span>الدعم من نفس الفريق اللي بيبني المنتج، على نفس الإيميل.</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
 <section class="cta-band">
   <div class="wrap cta-inner reveal">
     <p class="eyebrow eyebrow--plain">جرّب بنفسك</p>
