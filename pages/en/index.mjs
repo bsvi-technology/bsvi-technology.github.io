@@ -128,27 +128,6 @@ const body = `
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap">
-    <div class="grid g2" style="align-items:start;gap:clamp(24px,4vw,56px)">
-      <div class="reveal">
-        <p class="eyebrow">04 — The company</p>
-        <h2 style="margin-top:16px">An independent company building tools people actually use</h2>
-        <p class="lede" style="margin-top:18px">BSVI Technology builds management and business-intelligence systems and everyday apps. The method comes from the BSVI framework, published as a preprint that connects performance indicators, real profitability and the decision itself. PVM is that framework applied to multi-branch organisations; Lina applies it to a small decision repeated in every home.</p>
-        <div class="btn-row" style="margin-top:26px">
-          <a class="btn btn-line" href="about.html">About the company and the method ${arrow}</a>
-        </div>
-      </div>
-      <ul class="checks reveal">
-        <li><span class="tick"></span><span>The BSVI framework is published on Zenodo as a preprint and has not been peer reviewed.</span></li>
-        <li><span class="tick"></span><span>PVM ships with a full demo environment: 18 branches across 9 governorates.</span></li>
-        <li><span class="tick"></span><span>Lina is free, has no ads, and works offline.</span></li>
-        <li><span class="tick"></span><span>Support comes from the people who build the product, on the same address.</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
 <section class="cta-band">
   <div class="wrap cta-inner reveal">
     <p class="eyebrow eyebrow--plain">See it yourself</p>
