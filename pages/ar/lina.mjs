@@ -171,5 +171,6 @@ export default function () {
     title: "Lina — قايمة تجهيز الجواز | BSVI Technology",
     desc: "Lina تطبيق مجاني لتجهيز الجواز: بنود وميزانية وذهب وضمانات في قايمة واحدة، وقايمة منقولات PDF، ويشتغل أوفلاين على الموبايل.",
     body,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lina","url":"https://lina-qaema.surge.sh/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"قايمة تجهيز الجواز لك ولشريكك: الميزانية، المشتريات، قائمة المنقولات، والضمان في مكان واحد.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.surge.sh/"}}</script>`,
   });
 }
