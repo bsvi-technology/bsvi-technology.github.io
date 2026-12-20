@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img"><defs>
+  <linearGradient id="bsviBrass" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#C08A2E"/>
+    <stop offset=".55" stop-color="#E3B66B"/>
+    <stop offset="1" stop-color="#F0D49A"/>
+  </linearGradient>
+</defs><rect width="64" height="64" rx="15" fill="#0B0D11"/>
+  <g transform="translate(11,11) scale(1.05)"><g>
+  <path d="M20.6 4.2H9.6C6.5 4.2 4.2 6.5 4.2 9.6v20.8c0 3.1 2.3 5.4 5.4 5.4h20.8c3.1 0 5.4-2.3 5.4-5.4V20.6"
+        fill="none" stroke="#EDEEF0" stroke-width="2.7" stroke-linecap="round"/>
+  <rect x="10.4" y="24.4" width="3.8" height="7.4" rx="1.3" fill="url(#bsviBrass)"/>
+  <rect x="17.3" y="18.6" width="3.8" height="13.2" rx="1.3" fill="url(#bsviBrass)" opacity=".82"/>
+  <rect x="24.2" y="3.2" width="3.8" height="28.6" rx="1.3" fill="url(#bsviBrass)"/>
+</g></g></svg>
