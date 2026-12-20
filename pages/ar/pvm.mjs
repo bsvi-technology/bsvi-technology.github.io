@@ -1,63 +1,8 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PVM — ذكاء أعمال متعدد الفروع | BSVI Technology</title>
-<meta name="description" content="PVM منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد بمستويين، صحة الفرع، إنذار مبكر، وتقارير PDF عربية.">
-<meta name="theme-color" content="#fbfbf8">
-<script>(function(){try{var s=localStorage.getItem("bsvi-theme");var m=window.matchMedia("(prefers-color-scheme: dark)");var t=s||(m.matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
-<link rel="canonical" href="https://bsvi-technology.surge.sh/pvm.html">
-<link rel="alternate" hreflang="ar" href="https://bsvi-technology.surge.sh/pvm.html">
-<link rel="alternate" hreflang="en" href="https://bsvi-technology.surge.sh/en/pvm.html">
-<link rel="alternate" hreflang="x-default" href="https://bsvi-technology.surge.sh/pvm.html">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/style.css">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="BSVI Technology">
-<meta property="og:locale" content="ar_EG">
-<meta property="og:title" content="PVM — ذكاء أعمال متعدد الفروع | BSVI Technology">
-<meta property="og:description" content="PVM منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد بمستويين، صحة الفرع، إنذار مبكر، وتقارير PDF عربية.">
-<meta property="og:url" content="https://bsvi-technology.surge.sh/pvm.html">
-<meta property="og:image" content="https://bsvi-technology.surge.sh/assets/img/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="PVM — ذكاء أعمال متعدد الفروع | BSVI Technology">
-<meta name="twitter:description" content="PVM منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد بمستويين، صحة الفرع، إنذار مبكر، وتقارير PDF عربية.">
-<meta name="twitter:image" content="https://bsvi-technology.surge.sh/assets/img/og-cover.png">
+import { page, arrow, frame } from "../../gen/shell.mjs";
 
-</head>
-<body>
-<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
-<header class="site-header">
-  <div class="wrap nav">
-    <a class="brand" href="index.html" aria-label="BSVI Technology">
-      <img class="logo-dark" src="assets/brand/bsvi-logo.svg" alt="BSVI Technology" width="230" height="40">
-      <img class="logo-light" src="assets/brand/bsvi-logo-ink.svg" alt="BSVI Technology" width="230" height="40">
-    </a>
-    <div class="nav-actions">
-      <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي" aria-pressed="false">
-      <svg class="icon-sun" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.6"/><path d="M10 1.8v2M10 16.2v2M1.8 10h2M16.2 10h2M4.2 4.2l1.4 1.4M14.4 14.4l1.4 1.4M15.8 4.2l-1.4 1.4M5.6 14.4l-1.4 1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-      <svg class="icon-moon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.5 12.4A7 7 0 0 1 7.6 3.5a7 7 0 1 0 8.9 8.9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-    </button>
-      <button class="burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="navLinks">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="nav-links" id="navLinks" aria-label="القائمة">
-        <a href="index.html">الرئيسية</a>
-      <a href="pvm.html" class="active" aria-current="page">PVM</a>
-      <a href="lina.html">Lina</a>
-      <a href="about.html">عن الشركة</a>
-        <a class="nav-lang" href="../pvm.html" hreflang="en" title="النسخة العربية">AR</a>
-        <a class="nav-cta" href="contact.html">تواصل معنا</a>
-      </nav>
-    </div>
-  </div>
-</header>
-<main id="main">
+const DEMO = "https://bassem-moustafa-eg.github.io/bsvi-demo/";
 
+const body = `
 <section class="phero phero--pvm">
   <div class="wrap">
     <nav class="crumb" aria-label="مسار الصفحة"><a href="index.html">الرئيسية</a><span class="sep">/</span><span>PVM</span></nav>
@@ -67,17 +12,17 @@
         <h1>أرقام كل الفروع في سجل واحد، ومفيش رقم يوصل للقرار قبل ما يُعتمد.</h1>
         <p class="lede">PVM منصة ذكاء أعمال للمؤسسات اللي بتدير أكتر من فرع. بتجمع بيانات الفروع، بتمررها على مراجعة واعتماد، وبتطلع منها مؤشرات وتقارير تقدر تبني عليها قرار: مين أحسن فرع، فين الخسارة بتتكرر، وإيه اللي محتاج تدخّل الأسبوع الجاي.</p>
         <div class="btn-row phero-actions">
-          <a class="btn btn-solid" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">افتح النسخة التجريبية <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a class="btn btn-line" href="request.html">اطلب عرضًا للمؤسسة <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn-solid" href="${DEMO}" target="_blank" rel="noopener">افتح النسخة التجريبية ${arrow}</a>
+          <a class="btn btn-line" href="request.html">اطلب عرضًا للمؤسسة ${arrow}</a>
         </div>
       </div>
       <div class="reveal">
-        <figure class="frame-wrap">
-  <div class="frame">
-    <div class="frame-bar"><i></i><i></i><i></i><span class="url">bsvi-demo · لوحة المؤسسة</span></div>
-    <img src="assets/img/pvm-overview.png" alt="لوحة المؤسسة في PVM" width="1280" height="720" loading="lazy" decoding="async">
-  </div><figcaption class="fig-cap"><b>بيئة العرض</b><span>«الواحة للتجارة» — 18 فرعًا، بيانات افتراضية.</span></figcaption>
-</figure>
+        ${frame({
+          src: "assets/img/pvm-overview.png",
+          alt: "لوحة المؤسسة في PVM",
+          url: "bsvi-demo · لوحة المؤسسة",
+          caption: `<b>بيئة العرض</b><span>«الواحة للتجارة» — 18 فرعًا، بيانات افتراضية.</span>`,
+        })}
       </div>
     </div>
   </div>
@@ -165,36 +110,11 @@
       <p class="lede">لقطات من نفس حساب العرض اللي تحت، على مؤسسة «الواحة للتجارة» التجريبية: 18 فرعًا، وكل البيانات افتراضية.</p>
     </div>
     <div class="shots">
-      <div class="shot reveal"><figure class="frame-wrap">
-  <div class="frame">
-    <div class="frame-bar"><i></i><i></i><i></i><span class="url">bsvi-demo · لوحة المؤسسة</span></div>
-    <img src="assets/img/pvm-overview.png" alt="لوحة المؤسسة: صحة الفروع وأهم خمس ملاحظات والمؤشر المركب" width="1280" height="720" loading="lazy" decoding="async">
-  </div><figcaption class="fig-cap"><b>لوحة المؤسسة</b><span>صحة الفروع، وأهم خمس ملاحظات محتاجة قرار، والمؤشر المركب، في شاشة واحدة.</span></figcaption>
-</figure></div>
-      <div class="shot reveal"><figure class="frame-wrap">
-  <div class="frame">
-    <div class="frame-bar"><i></i><i></i><i></i><span class="url">bsvi-demo · صحة الفروع</span></div>
-    <img src="assets/img/pvm-branch-health.png" alt="صحة الفروع: مقارنة بين فروع مختلفة الحجم" width="1280" height="720" loading="lazy" decoding="async">
-  </div><figcaption class="fig-cap"><b>صحة الفروع</b><span>مقارنة عادلة بين فروع مختلفة الحجم: درجة الصحة ونسبة التحصيل والمتعثر أكثر من 30 يوم.</span></figcaption>
-</figure></div>
-      <div class="shot reveal"><figure class="frame-wrap">
-  <div class="frame">
-    <div class="frame-bar"><i></i><i></i><i></i><span class="url">bsvi-demo · الإنذار المبكر</span></div>
-    <img src="assets/img/pvm-early-warning.png" alt="الإنذار المبكر: تنبيهات مرتبة بالمحافظة" width="1280" height="720" loading="lazy" decoding="async">
-  </div><figcaption class="fig-cap"><b>الإنذار المبكر</b><span>تنبيهات مرتبة بالمحافظة، كل تنبيه بالسبب والخطوة المقترحة.</span></figcaption>
-</figure></div>
-      <div class="shot reveal"><figure class="frame-wrap">
-  <div class="frame">
-    <div class="frame-bar"><i></i><i></i><i></i><span class="url">bsvi-demo · موجز المدير</span></div>
-    <img src="assets/img/pvm-manager-brief.png" alt="موجز المدير: ملخص جاهز للاجتماع" width="1280" height="720" loading="lazy" decoding="async">
-  </div><figcaption class="fig-cap"><b>موجز المدير</b><span>ملخص جاهز للاجتماع، وكل رقم فيه بحسابه ومسؤوله.</span></figcaption>
-</figure></div>
-      <div class="shot wide reveal"><figure class="frame-wrap">
-  <div class="frame">
-    <div class="frame-bar"><i></i><i></i><i></i><span class="url">bsvi-demo · الإقفال الشهري</span></div>
-    <img src="assets/img/pvm-close.png" alt="الإقفال الشهري: الإيراد والتسويات وسجل التعديل" width="1280" height="720" loading="lazy" decoding="async">
-  </div><figcaption class="fig-cap"><b>الإقفال الشهري</b><span>الإيراد والتسويات وسجل التعديل وفارق الإقفال، في شاشة واحدة مقفولة بالتاريخ.</span></figcaption>
-</figure></div>
+      <div class="shot reveal">${frame({ src: "assets/img/pvm-overview.png", alt: "لوحة المؤسسة: صحة الفروع وأهم خمس ملاحظات والمؤشر المركب", url: "bsvi-demo · لوحة المؤسسة", caption: `<b>لوحة المؤسسة</b><span>صحة الفروع، وأهم خمس ملاحظات محتاجة قرار، والمؤشر المركب، في شاشة واحدة.</span>` })}</div>
+      <div class="shot reveal">${frame({ src: "assets/img/pvm-branch-health.png", alt: "صحة الفروع: مقارنة بين فروع مختلفة الحجم", url: "bsvi-demo · صحة الفروع", caption: `<b>صحة الفروع</b><span>مقارنة عادلة بين فروع مختلفة الحجم: درجة الصحة ونسبة التحصيل والمتعثر أكثر من 30 يوم.</span>` })}</div>
+      <div class="shot reveal">${frame({ src: "assets/img/pvm-early-warning.png", alt: "الإنذار المبكر: تنبيهات مرتبة بالمحافظة", url: "bsvi-demo · الإنذار المبكر", caption: `<b>الإنذار المبكر</b><span>تنبيهات مرتبة بالمحافظة، كل تنبيه بالسبب والخطوة المقترحة.</span>` })}</div>
+      <div class="shot reveal">${frame({ src: "assets/img/pvm-manager-brief.png", alt: "موجز المدير: ملخص جاهز للاجتماع", url: "bsvi-demo · موجز المدير", caption: `<b>موجز المدير</b><span>ملخص جاهز للاجتماع، وكل رقم فيه بحسابه ومسؤوله.</span>` })}</div>
+      <div class="shot wide reveal">${frame({ src: "assets/img/pvm-close.png", alt: "الإقفال الشهري: الإيراد والتسويات وسجل التعديل", url: "bsvi-demo · الإقفال الشهري", caption: `<b>الإقفال الشهري</b><span>الإيراد والتسويات وسجل التعديل وفارق الإقفال، في شاشة واحدة مقفولة بالتاريخ.</span>` })}</div>
     </div>
   </div>
 </section>
@@ -211,7 +131,7 @@
           <div class="cred"><span class="k">الباسورد</span><span class="v">PvmDemo2026</span><button class="copy" type="button" data-copy="PvmDemo2026" data-copied="تم النسخ">نسخ</button></div>
         </div>
         <div class="btn-row" style="margin-top:22px">
-          <a class="btn btn-solid" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">افتح النسخة التجريبية <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn-solid" href="${DEMO}" target="_blank" rel="noopener">افتح النسخة التجريبية ${arrow}</a>
         </div>
         <p class="form-note">الحساب للعرض بس، مش بيعدّل ولا بيحفظ أي حاجة.</p>
       </div>
@@ -245,47 +165,20 @@
     <h2>شوف PVM على بيانات نموذجية</h2>
     <p>افتح البيئة التجريبية وامشي على دورة كاملة، أو اطلب عرضًا لمؤسستك ونجهزه على بياناتك.</p>
     <div class="btn-row">
-      <a class="btn btn-solid" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">افتح النسخة التجريبية <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a class="btn btn-line" href="request.html">اطلب عرضًا للمؤسسة <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="btn btn-solid" href="${DEMO}" target="_blank" rel="noopener">افتح النسخة التجريبية ${arrow}</a>
+      <a class="btn btn-line" href="request.html">اطلب عرضًا للمؤسسة ${arrow}</a>
     </div>
   </div>
 </section>
+`;
 
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <img class="logo-dark" src="assets/brand/bsvi-logo.svg" alt="BSVI Technology" width="230" height="40">
-        <img class="logo-light" src="assets/brand/bsvi-logo-ink.svg" alt="BSVI Technology" width="230" height="40">
-        <p>نبني منصات قرار للمؤسسات متعددة الفروع، وبرامج يومية بسيطة للأفراد. عربي أولًا، وبيانات معتمدة.</p>
-      </div>
-      <div class="foot-col">
-        <h4>المنتجات</h4>
-        <a href="pvm.html">PVM — ذكاء الأعمال</a>
-        <a href="lina.html">Lina — تجهيز الجواز</a>
-        <a class="ext" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">النسخة التجريبية من PVM<svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3.4 8.6 8.6 3.4M4.6 3.4h4v4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="ext" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">موقع Lina<svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3.4 8.6 8.6 3.4M4.6 3.4h4v4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </div>
-      <div class="foot-col">
-        <h4>الشركة</h4>
-        <a href="about.html">عن الشركة والمنهج</a>
-        <a href="contact.html">تواصل معنا</a>
-        <a href="request.html">طلب عرض للمؤسسة</a>
-      </div>
-      <div class="foot-col">
-        <h4>البريد</h4>
-        <a href="mailto:technologybsvi@gmail.com">technologybsvi@gmail.com</a>
-        <span>الاستفسارات والعروض</span>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© <span data-year>2026</span> BSVI Technology. جميع الحقوق محفوظة.</span>
-      <span class="tag">تصميم وتطوير: BSVI Technology</span>
-    </div>
-  </div>
-</footer>
-<script src="assets/app.js" defer></script>
-
-</body>
-</html>
+export default function () {
+  return page({
+    lang: "ar",
+    file: "pvm.html",
+    navKey: "pvm",
+    title: "PVM — ذكاء أعمال متعدد الفروع | BSVI Technology",
+    desc: "PVM منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد بمستويين، صحة الفرع، إنذار مبكر، وتقارير PDF عربية.",
+    body,
+  });
+}

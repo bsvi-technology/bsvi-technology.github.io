@@ -1,63 +1,9 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lina — قايمة تجهيز الجواز | BSVI Technology</title>
-<meta name="description" content="Lina تطبيق مجاني لتجهيز الجواز: بنود وميزانية وذهب وضمانات في قايمة واحدة، وقايمة منقولات PDF، ويشتغل أوفلاين على الموبايل.">
-<meta name="theme-color" content="#fbfbf8">
-<script>(function(){try{var s=localStorage.getItem("bsvi-theme");var m=window.matchMedia("(prefers-color-scheme: dark)");var t=s||(m.matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
-<link rel="canonical" href="https://bsvi-technology.surge.sh/lina.html">
-<link rel="alternate" hreflang="ar" href="https://bsvi-technology.surge.sh/lina.html">
-<link rel="alternate" hreflang="en" href="https://bsvi-technology.surge.sh/en/lina.html">
-<link rel="alternate" hreflang="x-default" href="https://bsvi-technology.surge.sh/lina.html">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/style.css">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="BSVI Technology">
-<meta property="og:locale" content="ar_EG">
-<meta property="og:title" content="Lina — قايمة تجهيز الجواز | BSVI Technology">
-<meta property="og:description" content="Lina تطبيق مجاني لتجهيز الجواز: بنود وميزانية وذهب وضمانات في قايمة واحدة، وقايمة منقولات PDF، ويشتغل أوفلاين على الموبايل.">
-<meta property="og:url" content="https://bsvi-technology.surge.sh/lina.html">
-<meta property="og:image" content="https://bsvi-technology.surge.sh/assets/img/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Lina — قايمة تجهيز الجواز | BSVI Technology">
-<meta name="twitter:description" content="Lina تطبيق مجاني لتجهيز الجواز: بنود وميزانية وذهب وضمانات في قايمة واحدة، وقايمة منقولات PDF، ويشتغل أوفلاين على الموبايل.">
-<meta name="twitter:image" content="https://bsvi-technology.surge.sh/assets/img/og-cover.png">
+import { page, arrow, frame } from "../../gen/shell.mjs";
 
-</head>
-<body>
-<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
-<header class="site-header">
-  <div class="wrap nav">
-    <a class="brand" href="index.html" aria-label="BSVI Technology">
-      <img class="logo-dark" src="assets/brand/bsvi-logo.svg" alt="BSVI Technology" width="230" height="40">
-      <img class="logo-light" src="assets/brand/bsvi-logo-ink.svg" alt="BSVI Technology" width="230" height="40">
-    </a>
-    <div class="nav-actions">
-      <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي" aria-pressed="false">
-      <svg class="icon-sun" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.6"/><path d="M10 1.8v2M10 16.2v2M1.8 10h2M16.2 10h2M4.2 4.2l1.4 1.4M14.4 14.4l1.4 1.4M15.8 4.2l-1.4 1.4M5.6 14.4l-1.4 1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-      <svg class="icon-moon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.5 12.4A7 7 0 0 1 7.6 3.5a7 7 0 1 0 8.9 8.9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-    </button>
-      <button class="burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="navLinks">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="nav-links" id="navLinks" aria-label="القائمة">
-        <a href="index.html">الرئيسية</a>
-      <a href="pvm.html">PVM</a>
-      <a href="lina.html" class="active" aria-current="page">Lina</a>
-      <a href="about.html">عن الشركة</a>
-        <a class="nav-lang" href="../lina.html" hreflang="en" title="النسخة العربية">AR</a>
-        <a class="nav-cta" href="contact.html">تواصل معنا</a>
-      </nav>
-    </div>
-  </div>
-</header>
-<main id="main">
+const APP = "https://lina-qaema.surge.sh/";
+const SAMPLE = "https://lina-qaema.surge.sh/sample/lina-deed-sample-ar.pdf";
 
+const body = `
 <section class="phero phero--lina">
   <div class="wrap">
     <nav class="crumb" aria-label="مسار الصفحة"><a href="index.html">الرئيسية</a><span class="sep">/</span><span>Lina</span></nav>
@@ -67,8 +13,8 @@
         <h1>قايمة تجهيز الجواز، من أول بند لآخر مليم.</h1>
         <p class="lede">Lina تطبيق مجاني للعرايس والعروسين. بتحط كل بنود التجهيز في مكان واحد، والميزانية بتتحدث لوحدها، والذهب بالوزن والعيار، والضمانات بصور وتنبيهات. وفي الآخر ورقة منقولات مرتبة تطلع من بياناتكم الحقيقية.</p>
         <div class="btn-row phero-actions">
-          <a class="btn btn-solid" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">افتح التطبيق <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a class="btn btn-line" href="#install">إزاي تثبته على الموبايل <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn-solid" href="${APP}" target="_blank" rel="noopener">افتح التطبيق ${arrow}</a>
+          <a class="btn btn-line" href="#install">إزاي تثبته على الموبايل ${arrow}</a>
         </div>
         <div class="hero-meta">
           <span>مجاني بالكامل</span>
@@ -114,30 +60,10 @@
       <p class="lede">لقطات من التطبيق نفسه: القايمة، الميزانية، قايمة المنقولات، ودليل التجار.</p>
     </div>
     <div class="shots">
-      <div class="shot reveal"><figure class="frame-wrap">
-  <div class="frame">
-    <div class="frame-bar"><i></i><i></i><i></i><span class="url">lina-qaema · الرئيسية</span></div>
-    <img src="assets/img/lina-app-home.png" alt="الرئيسية داخل التطبيق: الميزانية والبنود مقسومة على الأقسام" width="1600" height="813" loading="lazy" decoding="async">
-  </div><figcaption class="fig-cap"><b>الرئيسية</b><span>الميزانية و«فاضل منها»، إجمالي القايمة، وبنودك مقسومة على الأقسام.</span></figcaption>
-</figure></div>
-      <div class="shot reveal"><figure class="frame-wrap">
-  <div class="frame">
-    <div class="frame-bar"><i></i><i></i><i></i><span class="url">lina-qaema · قائمة المنقولات</span></div>
-    <img src="assets/img/lina-app-doc.png" alt="قائمة المنقولات: فحص الجاهزية وأزرار الحفظ والتحميل" width="1600" height="813" loading="lazy" decoding="async">
-  </div><figcaption class="fig-cap"><b>قائمة المنقولات</b><span>فحص جاهزية الورقة، وتحته أزرار الحفظ والطبع وتحميل PDF.</span></figcaption>
-</figure></div>
-      <div class="shot reveal"><figure class="frame-wrap">
-  <div class="frame">
-    <div class="frame-bar"><i></i><i></i><i></i><span class="url">lina-qaema · تجار ومحلات</span></div>
-    <img src="assets/img/lina-app-market.png" alt="تجار ومحلات: دليل مرتب بالمحافظة والمسافة" width="1600" height="813" loading="lazy" decoding="async">
-  </div><figcaption class="fig-cap"><b>تجار ومحلات</b><span>دليل مرتب بالمحافظة والمسافة: نقل عفش، أثاث، وأجهزة منزلية.</span></figcaption>
-</figure></div>
-      <div class="shot reveal"><figure class="frame-wrap">
-  <div class="frame">
-    <div class="frame-bar"><i></i><i></i><i></i><span class="url">lina-qaema · رحلتنا</span></div>
-    <img src="assets/img/lina-app-journey.png" alt="رحلتنا: خطوات ما بعد الجواز" width="1600" height="813" loading="lazy" decoding="async">
-  </div><figcaption class="fig-cap"><b>رحلتنا</b><span>خطوات ما بعد الجواز: استلام المسكن، تغيير العنوان، التأمين، والملف الطبي.</span></figcaption>
-</figure></div>
+      <div class="shot reveal">${frame({ src: "assets/img/lina-app-home.png", alt: "الرئيسية داخل التطبيق: الميزانية والبنود مقسومة على الأقسام", url: "lina-qaema · الرئيسية", w: 1600, h: 813, caption: `<b>الرئيسية</b><span>الميزانية و«فاضل منها»، إجمالي القايمة، وبنودك مقسومة على الأقسام.</span>` })}</div>
+      <div class="shot reveal">${frame({ src: "assets/img/lina-app-doc.png", alt: "قائمة المنقولات: فحص الجاهزية وأزرار الحفظ والتحميل", url: "lina-qaema · قائمة المنقولات", w: 1600, h: 813, caption: `<b>قائمة المنقولات</b><span>فحص جاهزية الورقة، وتحته أزرار الحفظ والطبع وتحميل PDF.</span>` })}</div>
+      <div class="shot reveal">${frame({ src: "assets/img/lina-app-market.png", alt: "تجار ومحلات: دليل مرتب بالمحافظة والمسافة", url: "lina-qaema · تجار ومحلات", w: 1600, h: 813, caption: `<b>تجار ومحلات</b><span>دليل مرتب بالمحافظة والمسافة: نقل عفش، أثاث، وأجهزة منزلية.</span>` })}</div>
+      <div class="shot reveal">${frame({ src: "assets/img/lina-app-journey.png", alt: "رحلتنا: خطوات ما بعد الجواز", url: "lina-qaema · رحلتنا", w: 1600, h: 813, caption: `<b>رحلتنا</b><span>خطوات ما بعد الجواز: استلام المسكن، تغيير العنوان، التأمين، والملف الطبي.</span>` })}</div>
     </div>
   </div>
 </section>
@@ -159,7 +85,7 @@
           <li>أندرويد: من قائمة المتصفح اختار «إضافة إلى الشاشة الرئيسية». آيفون: زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».</li>
           <li>افتح الأيقونة وسجّل حسابك لو عايز قايمتك تتحفظ على السيرفر.</li>
         </ul>
-        <div class="card-foot"><a class="link-arrow" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">افتح التطبيق <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+        <div class="card-foot"><a class="link-arrow" href="${APP}" target="_blank" rel="noopener">افتح التطبيق ${arrow}</a></div>
       </article>
       <article class="card reveal">
         <div class="card-top"><span class="badge">Excel / WPS</span></div>
@@ -170,7 +96,7 @@
           <li>لو مفيش WPS Office على جهازك، نزّله من App Store أو Google Play، وهو مجاني.</li>
           <li>افتح الملف من مدير الملفات واختار «Open with WPS Office».</li>
         </ul>
-        <div class="card-foot"><a class="link-arrow" href="assets/files/Lina-Wedding-List-WPS.xlsx" download>نزّل الملف (xlsx · 76KB) <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+        <div class="card-foot"><a class="link-arrow" href="assets/files/Lina-Wedding-List-WPS.xlsx" download>نزّل الملف (xlsx · 76KB) ${arrow}</a></div>
       </article>
       <article class="card reveal">
         <div class="card-top"><span class="badge">PDF</span></div>
@@ -181,7 +107,7 @@
           <li>راجعه مع الطرف التاني، وسجّل الملاحظات.</li>
           <li>بعدها اعمل الورقة من داخل التطبيق، وهتطلع من بنودك الحقيقية.</li>
         </ul>
-        <div class="card-foot"><a class="link-arrow" href="https://lina-qaema.surge.sh/sample/lina-deed-sample-ar.pdf" target="_blank" rel="noopener">افتح النموذج (PDF · صفحتين) <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+        <div class="card-foot"><a class="link-arrow" href="${SAMPLE}" target="_blank" rel="noopener">افتح النموذج (PDF · صفحتين) ${arrow}</a></div>
       </article>
     </div>
   </div>
@@ -230,47 +156,20 @@
     <h2>ابدأ قايمتك من موبايلك</h2>
     <p>افتح Lina، ثبته على الشاشة الرئيسية، وابدأ من البنود الجاهزة أو من بنودك.</p>
     <div class="btn-row">
-      <a class="btn btn-solid" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">افتح التطبيق <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <a class="btn btn-line" href="contact.html">ابعتلنا ملاحظاتك <svg class="ico" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="btn btn-solid" href="${APP}" target="_blank" rel="noopener">افتح التطبيق ${arrow}</a>
+      <a class="btn btn-line" href="contact.html">ابعتلنا ملاحظاتك ${arrow}</a>
     </div>
   </div>
 </section>
+`;
 
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <img class="logo-dark" src="assets/brand/bsvi-logo.svg" alt="BSVI Technology" width="230" height="40">
-        <img class="logo-light" src="assets/brand/bsvi-logo-ink.svg" alt="BSVI Technology" width="230" height="40">
-        <p>نبني منصات قرار للمؤسسات متعددة الفروع، وبرامج يومية بسيطة للأفراد. عربي أولًا، وبيانات معتمدة.</p>
-      </div>
-      <div class="foot-col">
-        <h4>المنتجات</h4>
-        <a href="pvm.html">PVM — ذكاء الأعمال</a>
-        <a href="lina.html">Lina — تجهيز الجواز</a>
-        <a class="ext" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">النسخة التجريبية من PVM<svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3.4 8.6 8.6 3.4M4.6 3.4h4v4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="ext" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">موقع Lina<svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3.4 8.6 8.6 3.4M4.6 3.4h4v4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </div>
-      <div class="foot-col">
-        <h4>الشركة</h4>
-        <a href="about.html">عن الشركة والمنهج</a>
-        <a href="contact.html">تواصل معنا</a>
-        <a href="request.html">طلب عرض للمؤسسة</a>
-      </div>
-      <div class="foot-col">
-        <h4>البريد</h4>
-        <a href="mailto:technologybsvi@gmail.com">technologybsvi@gmail.com</a>
-        <span>الاستفسارات والعروض</span>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© <span data-year>2026</span> BSVI Technology. جميع الحقوق محفوظة.</span>
-      <span class="tag">تصميم وتطوير: BSVI Technology</span>
-    </div>
-  </div>
-</footer>
-<script src="assets/app.js" defer></script>
-
-</body>
-</html>
+export default function () {
+  return page({
+    lang: "ar",
+    file: "lina.html",
+    navKey: "lina",
+    title: "Lina — قايمة تجهيز الجواز | BSVI Technology",
+    desc: "Lina تطبيق مجاني لتجهيز الجواز: بنود وميزانية وذهب وضمانات في قايمة واحدة، وقايمة منقولات PDF، ويشتغل أوفلاين على الموبايل.",
+    body,
+  });
+}
