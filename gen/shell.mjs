@@ -75,12 +75,17 @@ export const arrow = ARROW;
 
 const EXT = `<svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3.4 8.6 8.6 3.4M4.6 3.4h4v4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
-export function page({ lang = "ar", file, title, desc, navKey, body, ogType = "website", jsonld = "", form = false }) {
+export function page({ lang = "ar", file, title, desc, navKey, body, ogType = "website", jsonld = "", form = false, noindex = false }) {
   const t = T[lang];
   const dir = lang === "ar" ? "rtl" : "ltr";
   const base = lang === "ar" ? "" : "../";
   const en = lang === "ar" ? "en/" : "";
   const canonical = lang === "ar" ? `${SITE}/${file}` : `${SITE}/en/${file}`;
+  // The switcher offers the other language, not this one: it names it and links
+  // to the same page on the other side. A 404 has no twin, so it goes home.
+  const other = lang === "ar" ? "en" : "ar";
+  const ot = T[other];
+  const otherHref = file === "404.html" ? (other === "en" ? "en/index.html" : "../index.html") : other === "en" ? `en/${file}` : `../${file}`;
   const altAr = `${SITE}/${file}`;
   const altEn = `${SITE}/en/${file}`;
 
@@ -101,7 +106,7 @@ export function page({ lang = "ar", file, title, desc, navKey, body, ogType = "w
       </button>
       <nav class="nav-links" id="navLinks" aria-label="${t.menu}">
         ${navItems}
-        <a class="nav-lang" href="${t.langHref(file)}" hreflang="${lang === "ar" ? "en" : "ar"}" title="${t.langTitle}">${t.langLabel}</a>
+        <a class="nav-lang" href="${otherHref}" hreflang="${other}" lang="${other}" dir="${other === "ar" ? "rtl" : "ltr"}" title="${ot.langTitle}">${other === "en" ? "EN" : "AR"}</a>
         <a class="nav-cta${navKey === "contact" ? " active" : ""}" href="contact.html">${t.contact}</a>
       </nav>
     </div>
@@ -150,6 +155,7 @@ export function page({ lang = "ar", file, title, desc, navKey, body, ogType = "w
 <title>${title}</title>
 <meta name="description" content="${desc}">
 <meta name="theme-color" content="#fbfbf8">
+${noindex ? `<meta name="robots" content="noindex">` : ""}
 ${THEME_SCRIPT}
 <link rel="canonical" href="${canonical}">
 <link rel="alternate" hreflang="ar" href="${altAr}">

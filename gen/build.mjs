@@ -56,7 +56,7 @@ const body404 = `
   </div>
 </section>`;
 put(join(OUT, "404.html"), page({
-  lang: "ar", file: "404.html", navKey: "none",
+  lang: "ar", file: "404.html", navKey: "none", noindex: true,
   title: "الصفحة مش موجودة | BSVI Technology",
   desc: "الصفحة اللي بتدور عليها مش موجودة على موقع BSVI Technology.",
   body: body404,

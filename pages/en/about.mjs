@@ -104,7 +104,7 @@ export default function () {
     file: "about.html",
     navKey: "about",
     title: "About the company and the method | BSVI Technology",
-    desc: "BSVI Technology builds management and business-intelligence systems. The method comes from the BSVI framework, published as a preprint on Zenodo, with four rules across every product.",
+    desc: "BSVI Technology builds management and business-intelligence systems. The method comes from the BSVI framework, a preprint on Zenodo, with four rules across every product.",
     body,
   });
 }
