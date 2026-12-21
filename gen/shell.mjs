@@ -1,5 +1,11 @@
 /* Page shell: shared head, header, footer. */
-export const SITE = "https://bsvi-technology.surge.sh";
+/* Where the site is published. GitHub Pages serves a project repository under a
+ * subpath, so the origin and that subpath are kept apart: every absolute URL the
+ * build writes (canonical, hreflang, og:image, sitemap, robots, the 404 links)
+ * comes from SITE, and none of them may name the host the site left. */
+export const SITE_ORIGIN = "https://bassem-moustafa-eg.github.io";
+export const BASE_PATH = "/bsvi-site";
+export const SITE = SITE_ORIGIN + BASE_PATH;
 
 const NAV = {
   ar: [
