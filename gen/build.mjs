@@ -18,6 +18,10 @@ const pages = [
   ["ar/contact.mjs", ""],
   ["ar/request.mjs", ""],
   ["ar/privacy.mjs", ""],
+  ["ar/industries.mjs", ""],
+  ["ar/security.mjs", ""],
+  ["ar/resources.mjs", ""],
+  ["ar/glossary.mjs", ""],
   ["en/index.mjs", "en/"],
   ["en/pvm.mjs", "en/"],
   ["en/lina.mjs", "en/"],
@@ -25,6 +29,10 @@ const pages = [
   ["en/contact.mjs", "en/"],
   ["en/request.mjs", "en/"],
   ["en/privacy.mjs", "en/"],
+  ["en/industries.mjs", "en/"],
+  ["en/security.mjs", "en/"],
+  ["en/resources.mjs", "en/"],
+  ["en/glossary.mjs", "en/"],
 ];
 
 function put(path, content) {

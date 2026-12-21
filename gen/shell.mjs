@@ -12,12 +12,18 @@ const NAV = {
     ["index.html", "الرئيسية", "home"],
     ["pvm.html", "PVM", "pvm"],
     ["lina.html", "Lina", "lina"],
+    ["industries.html", "القطاعات", "industries"],
+    ["resources.html", "الموارد", "resources"],
+    ["security.html", "الأمان", "security"],
     ["about.html", "عن الشركة", "about"],
   ],
   en: [
     ["index.html", "Home", "home"],
     ["pvm.html", "PVM", "pvm"],
     ["lina.html", "Lina", "lina"],
+    ["industries.html", "Industries", "industries"],
+    ["resources.html", "Resources", "resources"],
+    ["security.html", "Security", "security"],
     ["about.html", "About", "about"],
   ],
 };
@@ -38,6 +44,9 @@ const T = {
     footDemo: "النسخة التجريبية من PVM",
     footLinaSite: "موقع Lina",
     footAbout: "عن الشركة والمنهج",
+    footIndustries: "القطاعات",
+    footResources: "الموارد والمصطلحات",
+    footSecurity: "الأمان والثقة",
     footContact: "تواصل معنا",
     footPrivacy: "سياسة الخصوصية",
     footMailNote: "الاستفسارات والعروض",
@@ -59,6 +68,9 @@ const T = {
     footDemo: "PVM demo environment",
     footLinaSite: "Lina site",
     footAbout: "About and method",
+    footIndustries: "Industries",
+    footResources: "Resources and glossary",
+    footSecurity: "Security and trust",
     footContact: "Contact us",
     footPrivacy: "Privacy policy",
     footMailNote: "Enquiries and quotes",
@@ -139,6 +151,9 @@ export function page({ lang = "ar", file, title, desc, navKey, body, ogType = "w
       <div class="foot-col">
         <h4>${t.footCompany}</h4>
         <a href="about.html">${t.footAbout}</a>
+        <a href="industries.html">${t.footIndustries}</a>
+        <a href="resources.html">${t.footResources}</a>
+        <a href="security.html">${t.footSecurity}</a>
         <a href="contact.html">${t.footContact}</a>
         <a href="request.html">${lang === "ar" ? "طلب عرض للمؤسسة" : "Request a demo"}</a>
         <a href="privacy.html">${t.footPrivacy}</a>
