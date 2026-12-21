@@ -9,14 +9,17 @@
  *   - every internal link and anchor resolves to a file that exists;
  *   - the sitemap lists every page that is meant to be found, in both languages,
  *     and nothing that is not there;
- *   - the structured data parses and is the type it claims to be.
+ *   - the structured data parses and is the type it claims to be;
+ *   - no page is left asking not to be indexed, and nothing still names the
+ *     address the site was published at before GitHub Pages.
  */
 import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, dirname, posix } from "node:path";
+import { SITE as SITE_URL, BASE_PATH } from "./shell.mjs";
 
 const ROOT = process.cwd();
 const SITE = join(ROOT, "site");
-const SITE_ORIGIN = "https://bsvi-technology.surge.sh";
+const SITE_ORIGIN = SITE_URL;
 
 let failures = 0;
 let checks = 0;
@@ -98,7 +101,14 @@ for (const file of pages) {
       continue;
     }
     const [path, hash] = href.split("#");
-    const target = path.startsWith("/") ? join(SITE, path) : join(dirname(file), path);
+    // A root-absolute link has to sit inside the path the site is published
+    // under, or it leaves the site when Pages serves a project repository.
+    const target = path.startsWith(BASE_PATH + "/")
+      ? join(SITE, path.slice(BASE_PATH.length))
+      : path.startsWith("/")
+        ? null
+        : join(dirname(file), path);
+    if (target === null) { fail(name, `root-absolute link escapes ${BASE_PATH}: ${href}`); continue; }
     if (!existsSync(target)) { fail(name, `link does not resolve: ${href}`); continue; }
     ok();
     if (hash) {
@@ -107,6 +117,12 @@ for (const file of pages) {
       else ok();
     }
   }
+
+  // Nothing but the 404 may ask not to be indexed.
+  if (noindex && name !== "404.html") fail(name, "asks search engines not to index it"); else ok();
+
+  // Nothing may still point at the address the site was published at before.
+  if (/bsvi-technology\.surge\.sh/i.test(html)) fail(name, "still names the retired surge.sh address"); else ok();
 
   // Every page names its twin in the other language.
   const alts = [...html.matchAll(/<link\s+rel="alternate"\s+hreflang="(ar|en)"\s+href="([^"]*)"/gi)].map((m) => m[1]);
@@ -126,9 +142,11 @@ for (const p of listed) {
   else ok();
 }
 
-// robots.txt must point at the sitemap.
+// robots.txt must point at the sitemap, and must not close the site off.
 const robots = readFileSync(join(SITE, "robots.txt"), "utf8");
 if (!robots.includes(`${SITE_ORIGIN}/sitemap.xml`)) fail("robots.txt", "does not point at the sitemap"); else ok();
+if (!/^\s*Allow:\s*\/\s*$/m.test(robots)) fail("robots.txt", "does not allow the site"); else ok();
+if (/^\s*Disallow:\s*\/\s*$/m.test(robots)) fail("robots.txt", "disallows the whole site"); else ok();
 
 console.log(`\n${pages.length} pages · ${checks} checks passed · ${failures} failures`);
 process.exit(failures ? 1 : 0);
