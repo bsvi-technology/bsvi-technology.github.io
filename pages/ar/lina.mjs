@@ -81,7 +81,7 @@ const body = `
     <div class="psec-head reveal">
       <p class="pnum">03 — التثبيت والملفات</p>
       <h2>التطبيق، وملفات تستخدمها من أول يوم</h2>
-      <p class="lede">التطبيق بيتثبت من المتصفح على الموبايل. ومعاه ملف تجهيزات لـExcel/WPS، لو حبيت تشتغل على الكمبيوتر أو تطبع القايمة.</p>
+      <p class="lede">التطبيق بيتثبت من المتصفح على الموبايل. ومعاه ملف تجهيزات لـExcel/WPS ونموذج قايمة منقولات PDF، لو حبيت تشتغل على الكمبيوتر أو تشوف الشكل قبل ما تبدأ.</p>
     </div>
     <div class="pcards">
       <article class="pcard reveal">
@@ -105,6 +105,18 @@ const body = `
           <li>افتح الملف من مدير الملفات واختار «Open with WPS Office».</li>
         </ul>
         <div class="card-foot"><a class="link-arrow" href="${A}assets/files/Lina-Wedding-List-WPS.xlsx" download>نزّل الملف (xlsx · 76KB) ${arrow}</a></div>
+      </article>
+      <article class="pcard reveal">
+        <p class="pk">PDF</p>
+        <h3>نموذج قايمة المنقولات</h3>
+        <p>نموذج عربي من صفحتين بنفس ترتيب قايمة المنقولات المعتاد، تشوف شكله قبل ما تعمله من بياناتك جوه التطبيق.</p>
+        <ul class="flist">
+          <li>افتح اللينك، الملف بيعرض في المتصفح أو بينزل على جهازك.</li>
+          <li>راجعه مع الطرف التاني، وسجّل الملاحظات.</li>
+          <li>بعدها اعمل الورقة من داخل التطبيق، وهتطلع من بنودك الحقيقية.</li>
+          <li>الأسماء والأرقام والمبالغ اللي فيه افتراضية — للتوضيح بس.</li>
+        </ul>
+        <div class="card-foot"><a class="link-arrow" href="${A}assets/files/lina-deed-sample-ar.pdf" target="_blank" rel="noopener">افتح النموذج (PDF · صفحتين) ${arrow}</a></div>
       </article>
     </div>
   </div>

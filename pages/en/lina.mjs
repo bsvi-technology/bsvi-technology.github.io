@@ -81,7 +81,7 @@ const body = `
     <div class="psec-head reveal">
       <p class="pnum">03 — Install and files</p>
       <h2>The app, and files you can use from day one</h2>
-      <p class="lede">The app installs from the browser on a phone. With it comes a preparation sheet for Excel or WPS, if you would rather work on a computer or print the list.</p>
+      <p class="lede">The app installs from the browser on a phone. With it come a preparation sheet for Excel or WPS and a possession-list sample PDF, if you would rather work on a computer or see the shape before you start.</p>
     </div>
     <div class="pcards">
       <article class="pcard reveal">
@@ -105,6 +105,18 @@ const body = `
           <li>Open the file from your file manager and choose "Open with WPS Office".</li>
         </ul>
         <div class="card-foot"><a class="link-arrow" href="${A}assets/files/Lina-Wedding-List-WPS.xlsx" download>Download the file (xlsx · 76KB) ${arrow}</a></div>
+      </article>
+      <article class="pcard reveal">
+        <p class="pk">PDF</p>
+        <h3>The possession-list sample</h3>
+        <p>An Arabic two-page sample in the usual order of an Egyptian possession list, so you can see the shape before producing it from your own data in the app.</p>
+        <ul class="flist">
+          <li>Open the link; the file shows in the browser or downloads to your device.</li>
+          <li>Review it with the other party and note what you want to change.</li>
+          <li>Then produce the document inside the app, from your real items.</li>
+          <li>The names and amounts in it are fictional, for illustration only.</li>
+        </ul>
+        <div class="card-foot"><a class="link-arrow" href="${A}assets/files/lina-deed-sample-ar.pdf" target="_blank" rel="noopener">Open the sample (PDF · two pages) ${arrow}</a></div>
       </article>
     </div>
   </div>
