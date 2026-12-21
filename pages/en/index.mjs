@@ -94,7 +94,7 @@ const body = `
         ${frame({
           src: "../assets/img/lina-app-home.png",
           alt: "The Lina app home screen: budget, list total and items grouped by section",
-          url: "lina-qaema · home", eager: true,
+          url: "lina · home", eager: true,
         })}
       </div>
     </div>

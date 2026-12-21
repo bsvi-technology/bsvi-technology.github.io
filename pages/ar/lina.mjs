@@ -2,7 +2,6 @@ import { arrow, frame } from "../../gen/shell.mjs";
 import { productPage } from "../../gen/product.mjs";
 
 const APP = "/lina/";
-const SAMPLE = "https://lina-qaema.surge.sh/sample/lina-deed-sample-ar.pdf";
 const A = "../../";
 
 const NAV = [
@@ -69,10 +68,10 @@ const body = `
       <p class="lede">لقطات من التطبيق نفسه: القايمة، الميزانية، قايمة المنقولات، ودليل التجار.</p>
     </div>
     <div class="pshots">
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-home.png`, alt: "الرئيسية داخل التطبيق: الميزانية والبنود مقسومة على الأقسام", url: "lina-qaema · الرئيسية", w: 1600, h: 813, caption: `<b>الرئيسية</b><span>الميزانية و«فاضل منها»، إجمالي القايمة، وبنودك مقسومة على الأقسام.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-doc.png`, alt: "قائمة المنقولات: فحص الجاهزية وأزرار الحفظ والتحميل", url: "lina-qaema · قائمة المنقولات", w: 1600, h: 813, caption: `<b>قائمة المنقولات</b><span>فحص جاهزية الورقة، وتحته أزرار الحفظ والطبع وتحميل PDF.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-market.png`, alt: "تجار ومحلات: دليل مرتب بالمحافظة والمسافة", url: "lina-qaema · تجار ومحلات", w: 1600, h: 813, caption: `<b>تجار ومحلات</b><span>دليل مرتب بالمحافظة والمسافة: نقل عفش، أثاث، وأجهزة منزلية.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-journey.png`, alt: "رحلتنا: خطوات ما بعد الجواز", url: "lina-qaema · رحلتنا", w: 1600, h: 813, caption: `<b>رحلتنا</b><span>خطوات ما بعد الجواز: استلام المسكن، تغيير العنوان، التأمين، والملف الطبي.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-home.png`, alt: "الرئيسية داخل التطبيق: الميزانية والبنود مقسومة على الأقسام", url: "lina · الرئيسية", w: 1600, h: 813, caption: `<b>الرئيسية</b><span>الميزانية و«فاضل منها»، إجمالي القايمة، وبنودك مقسومة على الأقسام.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-doc.png`, alt: "قائمة المنقولات: فحص الجاهزية وأزرار الحفظ والتحميل", url: "lina · قائمة المنقولات", w: 1600, h: 813, caption: `<b>قائمة المنقولات</b><span>فحص جاهزية الورقة، وتحته أزرار الحفظ والطبع وتحميل PDF.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-market.png`, alt: "تجار ومحلات: دليل مرتب بالمحافظة والمسافة", url: "lina · تجار ومحلات", w: 1600, h: 813, caption: `<b>تجار ومحلات</b><span>دليل مرتب بالمحافظة والمسافة: نقل عفش، أثاث، وأجهزة منزلية.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-journey.png`, alt: "رحلتنا: خطوات ما بعد الجواز", url: "lina · رحلتنا", w: 1600, h: 813, caption: `<b>رحلتنا</b><span>خطوات ما بعد الجواز: استلام المسكن، تغيير العنوان، التأمين، والملف الطبي.</span>` })}</div>
     </div>
   </div>
 </section>
@@ -82,7 +81,7 @@ const body = `
     <div class="psec-head reveal">
       <p class="pnum">03 — التثبيت والملفات</p>
       <h2>التطبيق، وملفات تستخدمها من أول يوم</h2>
-      <p class="lede">التطبيق بيتثبت من المتصفح على الموبايل. ومعاه ملف تجهيزات لـExcel/WPS ونموذج قايمة منقولات PDF، لو حبيت تشتغل على الكمبيوتر أو تشوف الشكل قبل ما تبدأ.</p>
+      <p class="lede">التطبيق بيتثبت من المتصفح على الموبايل. ومعاه ملف تجهيزات لـExcel/WPS، لو حبيت تشتغل على الكمبيوتر أو تطبع القايمة.</p>
     </div>
     <div class="pcards">
       <article class="pcard reveal">
@@ -106,17 +105,6 @@ const body = `
           <li>افتح الملف من مدير الملفات واختار «Open with WPS Office».</li>
         </ul>
         <div class="card-foot"><a class="link-arrow" href="${A}assets/files/Lina-Wedding-List-WPS.xlsx" download>نزّل الملف (xlsx · 76KB) ${arrow}</a></div>
-      </article>
-      <article class="pcard reveal">
-        <p class="pk">PDF</p>
-        <h3>نموذج قايمة المنقولات</h3>
-        <p>نموذج عربي من صفحتين بنفس ترتيب قايمة المنقولات المعتاد، تشوف شكله قبل ما تعمله من بياناتك جوه التطبيق.</p>
-        <ul class="flist">
-          <li>افتح اللينك، الملف بيعرض في المتصفح أو بينزل على جهازك.</li>
-          <li>راجعه مع الطرف التاني، وسجّل الملاحظات.</li>
-          <li>بعدها اعمل الورقة من داخل التطبيق، وهتطلع من بنودك الحقيقية.</li>
-        </ul>
-        <div class="card-foot"><a class="link-arrow" href="${SAMPLE}" target="_blank" rel="noopener">افتح النموذج (PDF · صفحتين) ${arrow}</a></div>
       </article>
     </div>
   </div>

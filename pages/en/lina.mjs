@@ -2,7 +2,6 @@ import { arrow, frame } from "../../gen/shell.mjs";
 import { productPage } from "../../gen/product.mjs";
 
 const APP = "/lina/";
-const SAMPLE = "https://lina-qaema.surge.sh/sample/lina-deed-sample-ar.pdf";
 const A = "../../../";
 
 const NAV = [
@@ -69,10 +68,10 @@ const body = `
       <p class="lede">Screenshots from the app itself: the list, the budget, the possession list and the merchant directory.</p>
     </div>
     <div class="pshots">
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-home.png`, alt: "Home inside the app: budget and items by section", url: "lina-qaema · home", w: 1600, h: 813, caption: `<b>Home</b><span>The budget and what is left of it, the list total, and your items by section.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-doc.png`, alt: "The possession list: readiness check and the save and download buttons", url: "lina-qaema · possession list", w: 1600, h: 813, caption: `<b>Possession list</b><span>The readiness check, and under it the save, print and PDF buttons.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-market.png`, alt: "Merchants and shops: a directory ordered by governorate and distance", url: "lina-qaema · merchants", w: 1600, h: 813, caption: `<b>Merchants</b><span>A directory ordered by governorate and distance: movers, furniture and home appliances.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-journey.png`, alt: "Our journey: the steps after the wedding", url: "lina-qaema · our journey", w: 1600, h: 813, caption: `<b>Our journey</b><span>The steps after the wedding: taking the home, changing address, insurance and the medical file.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-home.png`, alt: "Home inside the app: budget and items by section", url: "lina · home", w: 1600, h: 813, caption: `<b>Home</b><span>The budget and what is left of it, the list total, and your items by section.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-doc.png`, alt: "The possession list: readiness check and the save and download buttons", url: "lina · possession list", w: 1600, h: 813, caption: `<b>Possession list</b><span>The readiness check, and under it the save, print and PDF buttons.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-market.png`, alt: "Merchants and shops: a directory ordered by governorate and distance", url: "lina · merchants", w: 1600, h: 813, caption: `<b>Merchants</b><span>A directory ordered by governorate and distance: movers, furniture and home appliances.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-journey.png`, alt: "Our journey: the steps after the wedding", url: "lina · our journey", w: 1600, h: 813, caption: `<b>Our journey</b><span>The steps after the wedding: taking the home, changing address, insurance and the medical file.</span>` })}</div>
     </div>
   </div>
 </section>
@@ -82,7 +81,7 @@ const body = `
     <div class="psec-head reveal">
       <p class="pnum">03 — Install and files</p>
       <h2>The app, and files you can use from day one</h2>
-      <p class="lede">The app installs from the browser on a phone. With it come a preparation sheet for Excel or WPS and a possession-list sample PDF, if you would rather work on a computer or see the shape before you start.</p>
+      <p class="lede">The app installs from the browser on a phone. With it comes a preparation sheet for Excel or WPS, if you would rather work on a computer or print the list.</p>
     </div>
     <div class="pcards">
       <article class="pcard reveal">
@@ -106,17 +105,6 @@ const body = `
           <li>Open the file from your file manager and choose "Open with WPS Office".</li>
         </ul>
         <div class="card-foot"><a class="link-arrow" href="${A}assets/files/Lina-Wedding-List-WPS.xlsx" download>Download the file (xlsx · 76KB) ${arrow}</a></div>
-      </article>
-      <article class="pcard reveal">
-        <p class="pk">PDF</p>
-        <h3>The possession-list sample</h3>
-        <p>An Arabic two-page sample in the usual order of an Egyptian possession list, so you can see the shape before producing it from your own data in the app.</p>
-        <ul class="flist">
-          <li>Open the link; the file shows in the browser or downloads to your device.</li>
-          <li>Review it with the other party and note what you want to change.</li>
-          <li>Then produce the document inside the app, from your real items.</li>
-        </ul>
-        <div class="card-foot"><a class="link-arrow" href="${SAMPLE}" target="_blank" rel="noopener">Open the sample (PDF · two pages) ${arrow}</a></div>
       </article>
     </div>
   </div>

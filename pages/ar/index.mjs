@@ -94,7 +94,7 @@ const body = `
         ${frame({
           src: "assets/img/lina-app-home.png",
           alt: "الشاشة الرئيسية في تطبيق Lina: الميزانية وإجمالي القايمة والبنود مقسومة على الأقسام",
-          url: "lina-qaema · الرئيسية", eager: true,
+          url: "lina · الرئيسية", eager: true,
         })}
       </div>
     </div>
