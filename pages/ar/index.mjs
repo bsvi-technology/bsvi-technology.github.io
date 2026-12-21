@@ -21,7 +21,7 @@ const body = `
       ${frame({
         src: "assets/img/pvm-overview.png",
         alt: "لوحة المؤسسة في PVM: صحة الفروع وأهم الملاحظات والمؤشر المركب",
-        url: "bsvi-demo · لوحة المؤسسة",
+        url: "bsvi-demo · لوحة المؤسسة", eager: true,
         caption: `<b>PVM</b><span>لوحة المؤسسة في البيئة التجريبية — 18 فرعًا، وكل البيانات افتراضية.</span>`,
       })}
       <figure class="hero-phone">
@@ -69,7 +69,7 @@ const body = `
         ${frame({
           src: "assets/img/pvm-manager-brief.png",
           alt: "ملخص المدير في PVM: أهم الأرقام والانحرافات في شاشة واحدة",
-          url: "bsvi-demo · ملخص المدير",
+          url: "bsvi-demo · ملخص المدير", eager: true,
         })}
       </div>
     </div>
@@ -94,7 +94,7 @@ const body = `
         ${frame({
           src: "assets/img/lina-app-home.png",
           alt: "الشاشة الرئيسية في تطبيق Lina: الميزانية وإجمالي القايمة والبنود مقسومة على الأقسام",
-          url: "lina-qaema · الرئيسية",
+          url: "lina-qaema · الرئيسية", eager: true,
         })}
       </div>
     </div>

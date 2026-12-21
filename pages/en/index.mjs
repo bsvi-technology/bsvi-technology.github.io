@@ -21,7 +21,7 @@ const body = `
       ${frame({
         src: "assets/img/pvm-overview.png",
         alt: "The PVM organisation dashboard: branch health, key observations and the composite indicator",
-        url: "bsvi-demo · organisation dashboard",
+        url: "bsvi-demo · organisation dashboard", eager: true,
         caption: `<b>PVM</b><span>The organisation dashboard in the demo environment: 18 branches, all data fictional.</span>`,
       })}
       <figure class="hero-phone">
@@ -69,7 +69,7 @@ const body = `
         ${frame({
           src: "assets/img/pvm-manager-brief.png",
           alt: "The PVM manager brief: the numbers and variances that matter on one screen",
-          url: "bsvi-demo · manager brief",
+          url: "bsvi-demo · manager brief", eager: true,
         })}
       </div>
     </div>
@@ -94,7 +94,7 @@ const body = `
         ${frame({
           src: "assets/img/lina-app-home.png",
           alt: "The Lina app home screen: budget, list total and items grouped by section",
-          url: "lina-qaema · home",
+          url: "lina-qaema · home", eager: true,
         })}
       </div>
     </div>

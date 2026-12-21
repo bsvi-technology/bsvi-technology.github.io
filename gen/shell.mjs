@@ -216,11 +216,11 @@ ${form ? `<script src="${base}assets/contact.js" defer></script>` : ""}
 `;
 }
 
-export function frame({ src, alt, url, w = 1280, h = 720, caption = "" }) {
+export function frame({ src, alt, url, w = 1280, h = 720, caption = "", eager = false }) {
   return `<figure class="frame-wrap">
   <div class="frame">
     <div class="frame-bar"><i></i><i></i><i></i><span class="url">${url}</span></div>
-    <img src="${src}" alt="${alt}" width="${w}" height="${h}" loading="lazy" decoding="async">
+    <img src="${src}" alt="${alt}" width="${w}" height="${h}" loading="${eager ? "eager" : "lazy"}" decoding="async">
   </div>${caption ? `<figcaption class="fig-cap">${caption}</figcaption>` : ""}
 </figure>`;
 }
