@@ -159,7 +159,7 @@ export default function () {
     navKey: "home",
     title: "BSVI Technology — أنظمة إدارة وذكاء أعمال",
     desc: "BSVI Technology تبني أنظمة إدارة وذكاء أعمال: PVM لذكاء الأعمال متعدد الفروع، وLina لتجهيز الجواز. عربي أولًا، ببيانات معتمدة وقرارات قابلة للتتبع.",
-    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.surge.sh/","logo":"https://bsvi-technology.surge.sh/assets/brand/bsvi-logo.svg","email":"technologybsvi@gmail.com","description":"Management systems and business intelligence: PVM for multi-branch intelligence, Lina for wedding preparation.","sameAs":["https://doi.org/10.5281/zenodo.21322774"]}</script>`,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BSVI Technology","url":"https://bassem-moustafa-eg.github.io/bsvi-site/","logo":"https://bassem-moustafa-eg.github.io/bsvi-site/assets/brand/bsvi-logo.svg","email":"technologybsvi@gmail.com","description":"Management systems and business intelligence: PVM for multi-branch intelligence, Lina for wedding preparation.","sameAs":["https://doi.org/10.5281/zenodo.21322774"]}</script>`,
     body,
   });
 }
