@@ -8,8 +8,8 @@ const body = `
       <h1>أرقام واضحة،<br><em>قرارات</em> قابلة للتتبع.</h1>
       <p class="lede">بنبني منصات إدارة وذكاء أعمال للمؤسسات متعددة الفروع، وبرامج يومية بسيطة للأفراد. المبدأ واحد في كل منتج: رقم له تعريف واحد، يمر على مراجعة واعتماد، ويرجع لصاحبه في أي وقت.</p>
       <div class="btn-row">
-        <a class="btn btn-solid" href="pvm/">تعرّف على PVM ${arrow}</a>
-        <a class="btn btn-line" href="lina/">تعرّف على Lina ${arrow}</a>
+        <a class="btn btn-solid" href="products/pvm/">تعرّف على PVM ${arrow}</a>
+        <a class="btn btn-line" href="products/lina/">تعرّف على Lina ${arrow}</a>
       </div>
       <div class="hero-meta">
         <span>منتجان في السوق</span>
@@ -61,7 +61,7 @@ const body = `
           <span class="pill">تقارير PDF عربية</span>
         </div>
         <div class="btn-row" style="margin-top:20px">
-          <a class="btn btn-solid" href="pvm/">ادخل قسم PVM ${arrow}</a>
+          <a class="btn btn-solid" href="products/pvm/">ادخل قسم PVM ${arrow}</a>
           <a class="btn btn-line" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">افتح البيئة التجريبية ${arrow}</a>
         </div>
       </div>
@@ -86,7 +86,7 @@ const body = `
           <span class="pill">مجاني</span>
         </div>
         <div class="btn-row" style="margin-top:20px">
-          <a class="btn btn-solid" href="lina/">ادخل قسم Lina ${arrow}</a>
+          <a class="btn btn-solid" href="products/lina/">ادخل قسم Lina ${arrow}</a>
           <a class="btn btn-line" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">افتح Lina ${arrow}</a>
         </div>
       </div>

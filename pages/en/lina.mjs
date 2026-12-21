@@ -3,7 +3,7 @@ import { productPage } from "../../gen/product.mjs";
 
 const APP = "https://lina-qaema.surge.sh/";
 const SAMPLE = "https://lina-qaema.surge.sh/sample/lina-deed-sample-ar.pdf";
-const A = "../../";
+const A = "../../../";
 
 const NAV = [
   ["#product", "The app", "product"],
@@ -170,7 +170,7 @@ const body = `
       </div>
       <div class="pattr-links">
         <a href="${A}en/index.html">${arrow}<span>BSVI Technology site<small>The company that builds Lina</small></span></a>
-        <a href="${A}en/pvm/">${arrow}<span>The PVM section<small>The business-intelligence platform from the same company</small></span></a>
+        <a href="${A}en/products/pvm/">${arrow}<span>The PVM section<small>The business-intelligence platform from the same company</small></span></a>
         <a href="${A}en/contact.html">${arrow}<span>Contact us<small>technologybsvi@gmail.com</small></span></a>
       </div>
     </div>
@@ -199,6 +199,6 @@ export default function () {
     title: "Lina — the wedding preparation list | BSVI Technology",
     desc: "Lina is a free app for wedding preparation: items, budget, gold and warranties in one list, a possession-list PDF, and it works offline on a phone.",
     body,
-    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lina","url":"https://bsvi-technology.github.io/en/lina/","sameAs":"https://lina-qaema.surge.sh/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"The wedding preparation list for you and your partner: budget, purchases, possession list and warranties in one place.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lina","url":"https://bsvi-technology.github.io/en/products/lina/","sameAs":"https://lina-qaema.surge.sh/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"The wedding preparation list for you and your partner: budget, purchases, possession list and warranties in one place.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
   });
 }

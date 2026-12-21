@@ -8,8 +8,8 @@ const body = `
       <h1>Clear numbers,<br><em>traceable</em> decisions.</h1>
       <p class="lede">We build management and business intelligence platforms for organisations with many branches, and simple everyday apps for people. One principle in every product: a number has one definition, passes review and approval, and can be traced back to its owner at any time.</p>
       <div class="btn-row">
-        <a class="btn btn-solid" href="pvm/">Explore PVM ${arrow}</a>
-        <a class="btn btn-line" href="lina/">Explore Lina ${arrow}</a>
+        <a class="btn btn-solid" href="products/pvm/">Explore PVM ${arrow}</a>
+        <a class="btn btn-line" href="products/lina/">Explore Lina ${arrow}</a>
       </div>
       <div class="hero-meta">
         <span>Two products in the market</span>
@@ -61,7 +61,7 @@ const body = `
           <span class="pill">Arabic PDF reports</span>
         </div>
         <div class="btn-row" style="margin-top:20px">
-          <a class="btn btn-solid" href="pvm/">Enter the PVM section ${arrow}</a>
+          <a class="btn btn-solid" href="products/pvm/">Enter the PVM section ${arrow}</a>
           <a class="btn btn-line" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">Open the demo ${arrow}</a>
         </div>
       </div>
@@ -86,7 +86,7 @@ const body = `
           <span class="pill">Free</span>
         </div>
         <div class="btn-row" style="margin-top:20px">
-          <a class="btn btn-solid" href="lina/">Enter the Lina section ${arrow}</a>
+          <a class="btn btn-solid" href="products/lina/">Enter the Lina section ${arrow}</a>
           <a class="btn btn-line" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">Open Lina ${arrow}</a>
         </div>
       </div>

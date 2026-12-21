@@ -10,8 +10,8 @@ export const SITE = SITE_ORIGIN + BASE_PATH;
 const NAV = {
   ar: [
     ["index.html", "الرئيسية", "home"],
-    ["pvm/", "PVM", "pvm"],
-    ["lina/", "Lina", "lina"],
+    ["products/pvm/", "PVM", "pvm"],
+    ["products/lina/", "Lina", "lina"],
     ["industries.html", "القطاعات", "industries"],
     ["resources.html", "الموارد", "resources"],
     ["security.html", "الأمان", "security"],
@@ -19,8 +19,8 @@ const NAV = {
   ],
   en: [
     ["index.html", "Home", "home"],
-    ["pvm/", "PVM", "pvm"],
-    ["lina/", "Lina", "lina"],
+    ["products/pvm/", "PVM", "pvm"],
+    ["products/lina/", "Lina", "lina"],
     ["industries.html", "Industries", "industries"],
     ["resources.html", "Resources", "resources"],
     ["security.html", "Security", "security"],
@@ -143,8 +143,8 @@ export function page({ lang = "ar", file, title, desc, navKey, body, ogType = "w
       </div>
       <div class="foot-col">
         <h4>${t.footProducts}</h4>
-        <a href="pvm/">${t.footPvm}</a>
-        <a href="lina/">${t.footLina}</a>
+        <a href="products/pvm/">${t.footPvm}</a>
+        <a href="products/lina/">${t.footLina}</a>
         <a class="ext" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">${t.footDemo}${EXT}</a>
         <a class="ext" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">${t.footLinaSite}${EXT}</a>
       </div>

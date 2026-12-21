@@ -2,7 +2,7 @@ import { arrow, frame } from "../../gen/shell.mjs";
 import { productPage } from "../../gen/product.mjs";
 
 const DEMO = "https://bassem-moustafa-eg.github.io/bsvi-demo/";
-const A = "../";
+const A = "../../";
 
 const NAV = [
   ["#product", "المنتج", "product"],
@@ -184,7 +184,7 @@ const body = `
       </div>
       <div class="pattr-links">
         <a href="${A}index.html">${arrow}<span>موقع BSVI Technology<small>الشركة اللي بتطوّر PVM</small></span></a>
-        <a href="${A}lina/">${arrow}<span>قسم Lina<small>تطبيق تجهيز الجواز من نفس الشركة</small></span></a>
+        <a href="${A}products/lina/">${arrow}<span>قسم Lina<small>تطبيق تجهيز الجواز من نفس الشركة</small></span></a>
         <a href="${A}contact.html">${arrow}<span>تواصل معنا<small>technologybsvi@gmail.com</small></span></a>
       </div>
     </div>
@@ -213,6 +213,6 @@ export default function () {
     title: "PVM — ذكاء أعمال متعدد الفروع | BSVI Technology",
     desc: "PVM منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد بمستويين، صحة الفرع، إنذار مبكر، وتقارير PDF عربية.",
     body,
-    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bsvi-technology.github.io/pvm/","sameAs":"https://bassem-moustafa-eg.github.io/bsvi-demo/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد، صحة الفرع، وإنذار مبكر.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bsvi-technology.github.io/products/pvm/","sameAs":"https://bassem-moustafa-eg.github.io/bsvi-demo/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد، صحة الفرع، وإنذار مبكر.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
   });
 }

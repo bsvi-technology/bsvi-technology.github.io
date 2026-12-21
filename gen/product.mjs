@@ -1,4 +1,4 @@
-/* Product sections: /pvm/ and /lina/, Arabic and English.
+/* Product sections: /products/pvm/ and /products/lina/, Arabic and English.
  *
  * Each product is a section of the site, not a page inside the company
  * brochure: its own header, navigation, colour, type treatment, hero and
@@ -6,6 +6,11 @@
  * ./shell.mjs stays what it is; nothing here is used by company pages.
  */
 import { SITE, arrow } from "./shell.mjs";
+
+/* Where the product sections sit under each language root. The bare /pvm/ and
+ * /lina/ addresses belong to the two applications themselves, so the marketing
+ * sections live one level down, under /products/. */
+export const SECTION = "products";
 
 /* Where each product's own build lives. One place, so a moved address is one edit. */
 export const PRODUCTS = {
@@ -123,16 +128,17 @@ export function productPage({
   const t = T[lang];
   const other = lang === "ar" ? "en" : "ar";
   const dir = lang === "ar" ? "rtl" : "ltr";
-  /* /pvm/index.html sits one level down, /en/pvm/index.html two. */
-  const base = lang === "ar" ? "../" : "../../";
-  const canonical = lang === "ar" ? `${SITE}/${key}/` : `${SITE}/en/${key}/`;
-  const altAr = `${SITE}/${key}/`;
-  const altEn = `${SITE}/en/${key}/`;
-  const otherHref = lang === "ar" ? `${base}en/${key}/` : `${base}${key}/`;
+  /* /products/pvm/index.html sits two levels down, the English twin three. */
+  const seg = `${SECTION}/${key}`;
+  const base = lang === "ar" ? "../../" : "../../../";
+  const canonical = lang === "ar" ? `${SITE}/${seg}/` : `${SITE}/en/${seg}/`;
+  const altAr = `${SITE}/${seg}/`;
+  const altEn = `${SITE}/en/${seg}/`;
+  const otherHref = lang === "ar" ? `${base}en/${seg}/` : `${base}${seg}/`;
   const companyHref = `${base}index.html`;
   const otherKey = OTHER[key];
   const otherName = PRODUCTS[otherKey].name;
-  const otherHrefSection = lang === "ar" ? `${base}${otherKey}/` : `${base}en/${otherKey}/`;
+  const otherHrefSection = lang === "ar" ? `${base}${SECTION}/${otherKey}/` : `${base}en/${SECTION}/${otherKey}/`;
 
   const navItems = nav
     .map(([href, label, k]) => `<a href="${href}"${k === navKey ? ' class="active" aria-current="true"' : ""}>${label}</a>`)

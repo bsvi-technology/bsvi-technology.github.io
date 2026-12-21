@@ -3,7 +3,7 @@ import { productPage } from "../../gen/product.mjs";
 
 const APP = "https://lina-qaema.surge.sh/";
 const SAMPLE = "https://lina-qaema.surge.sh/sample/lina-deed-sample-ar.pdf";
-const A = "../";
+const A = "../../";
 
 const NAV = [
   ["#product", "التطبيق", "product"],
@@ -170,7 +170,7 @@ const body = `
       </div>
       <div class="pattr-links">
         <a href="${A}index.html">${arrow}<span>موقع BSVI Technology<small>الشركة اللي بتطوّر Lina</small></span></a>
-        <a href="${A}pvm/">${arrow}<span>قسم PVM<small>منصة ذكاء الأعمال من نفس الشركة</small></span></a>
+        <a href="${A}products/pvm/">${arrow}<span>قسم PVM<small>منصة ذكاء الأعمال من نفس الشركة</small></span></a>
         <a href="${A}contact.html">${arrow}<span>تواصل معنا<small>technologybsvi@gmail.com</small></span></a>
       </div>
     </div>
@@ -199,6 +199,6 @@ export default function () {
     title: "Lina — قايمة تجهيز الجواز | BSVI Technology",
     desc: "Lina تطبيق مجاني لتجهيز الجواز: بنود وميزانية وذهب وضمانات في قايمة واحدة، وقايمة منقولات PDF، ويشتغل أوفلاين على الموبايل.",
     body,
-    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lina","url":"https://bsvi-technology.github.io/lina/","sameAs":"https://lina-qaema.surge.sh/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"قايمة تجهيز الجواز لك ولشريكك: الميزانية، المشتريات، قائمة المنقولات، والضمان في مكان واحد.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lina","url":"https://bsvi-technology.github.io/products/lina/","sameAs":"https://lina-qaema.surge.sh/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"قايمة تجهيز الجواز لك ولشريكك: الميزانية، المشتريات، قائمة المنقولات، والضمان في مكان واحد.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
   });
 }

@@ -13,8 +13,8 @@ const OUT = join(ROOT, "site");
 /* [source module, path written inside site/] */
 const pages = [
   ["ar/index.mjs", "index.html"],
-  ["ar/pvm.mjs", "pvm/index.html"],
-  ["ar/lina.mjs", "lina/index.html"],
+  ["ar/pvm.mjs", "products/pvm/index.html"],
+  ["ar/lina.mjs", "products/lina/index.html"],
   ["ar/about.mjs", "about.html"],
   ["ar/contact.mjs", "contact.html"],
   ["ar/request.mjs", "request.html"],
@@ -24,8 +24,8 @@ const pages = [
   ["ar/resources.mjs", "resources.html"],
   ["ar/glossary.mjs", "glossary.html"],
   ["en/index.mjs", "en/index.html"],
-  ["en/pvm.mjs", "en/pvm/index.html"],
-  ["en/lina.mjs", "en/lina/index.html"],
+  ["en/pvm.mjs", "en/products/pvm/index.html"],
+  ["en/lina.mjs", "en/products/lina/index.html"],
   ["en/about.mjs", "en/about.html"],
   ["en/contact.mjs", "en/contact.html"],
   ["en/request.mjs", "en/request.html"],
@@ -36,15 +36,25 @@ const pages = [
   ["en/glossary.mjs", "en/glossary.html"],
 ];
 
-/* The product pages used to sit at /pvm.html and /lina.html. Each product now
- * has its own section, so those two addresses keep working as redirects: the
- * built-in links people may have saved, shared or printed still land on the
- * right product, and search engines are pointed at the new address. */
+/* The product sections have had two addresses before this one. They started at
+ * /pvm.html and /lina.html, then moved to /pvm/ and /lina/. Those bare paths now
+ * belong to the two applications, so the sections live under /products/, and
+ * every earlier address keeps working as a redirect: links people saved, shared
+ * or printed still land on the right section, and search engines are pointed at
+ * the new address.
+ *
+ * The two stubs at pvm/index.html and lina/index.html are placeholders for the
+ * applications. Once an app is deployed to its own path it replaces its stub,
+ * and these two entries should be dropped from the build. */
 const redirects = [
-  ["pvm.html", "pvm/", "ar", "PVM"],
-  ["lina.html", "lina/", "ar", "Lina"],
-  ["en/pvm.html", "pvm/", "en", "PVM"],
-  ["en/lina.html", "lina/", "en", "Lina"],
+  ["pvm.html", "products/pvm/", "ar", "PVM"],
+  ["lina.html", "products/lina/", "ar", "Lina"],
+  ["en/pvm.html", "products/pvm/", "en", "PVM"],
+  ["en/lina.html", "products/lina/", "en", "Lina"],
+  ["pvm/index.html", "products/pvm/", "ar", "PVM"],
+  ["lina/index.html", "products/lina/", "ar", "Lina"],
+  ["en/pvm/index.html", "products/pvm/", "en", "PVM"],
+  ["en/lina/index.html", "products/lina/", "en", "Lina"],
 ];
 
 function put(path, content) {
@@ -63,15 +73,19 @@ for (const [mod, out] of pages) {
 /* ---------- redirects from the old product addresses ---------- */
 const THEME_SCRIPT = `<script>(function(){try{var s=localStorage.getItem("bsvi-theme");var m=window.matchMedia("(prefers-color-scheme: dark)");var t=s||(m.matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>`;
 
-for (const [from, to, lang, name] of redirects) {
+for (const [from, toAbs, lang, name] of redirects) {
   const dir = lang === "ar" ? "" : "en/";
-  const canonical = `${SITE}/${dir}${to}`;
-  const altAr = `${SITE}/${to}`;
-  const altEn = `${SITE}/en/${to}`;
+  /* The stub links to its target relative to its own directory, so it works
+   * wherever the site is served from. */
+  const up = "../".repeat(from.split("/").length - 1);
+  const to = up + toAbs;
+  const canonical = `${SITE}/${dir}${toAbs}`;
+  const altAr = `${SITE}/${toAbs}`;
+  const altEn = `${SITE}/en/${toAbs}`;
   const title = lang === "ar" ? `${name} — صفحة اتغيرت | BSVI Technology` : `${name} — this page moved | BSVI Technology`;
   const desc = lang === "ar"
-    ? `${name} بقى ليه قسم مستقل على موقع BSVI Technology.`
-    : `${name} now has its own section on the BSVI Technology site.`;
+    ? `قسم ${name} بقى على عنوان جديد تحت أقسام المنتجات في موقع BSVI Technology.`
+    : `The ${name} section has moved to its new address under products on the BSVI Technology site.`;
   const say = lang === "ar"
     ? `قسم ${name} بقى على عنوان جديد. لو الصفحة ما فتحتش لوحدها، دوس على اللينك.`
     : `The ${name} section is at a new address. If the page does not open by itself, follow the link.`;
@@ -89,7 +103,7 @@ ${THEME_SCRIPT}
 <link rel="canonical" href="${canonical}">
 <link rel="alternate" hreflang="ar" href="${altAr}">
 <link rel="alternate" hreflang="en" href="${altEn}">
-<link rel="icon" href="${lang === "ar" ? "" : "../"}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${up}assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BSVI Technology">
 <meta property="og:title" content="${title}">
@@ -101,7 +115,7 @@ ${THEME_SCRIPT}
 <body>
 <main id="main" style="font-family:system-ui,sans-serif;max-width:34rem;margin:18vh auto;padding:0 1.2rem;line-height:1.7">
 <h1 style="font-size:1.3rem">${say}</h1>
-<p><a href="${to}">${name}</a> · <a href="index.html">${back}</a></p>
+<p><a href="${to}">${name}</a> · <a href="${up}index.html">${back}</a></p>
 </main>
 </body>
 </html>
@@ -119,8 +133,8 @@ const body404 = `
     <p class="lede" style="margin:8px auto 0;font-size:.95rem">This page does not exist. <a href="${BASE_PATH}/en/index.html" style="color:var(--accent)">English site</a></p>
     <div class="btn-row" style="justify-content:center;margin-top:26px">
       <a class="btn btn-solid" href="${BASE_PATH}/index.html">الرئيسية ${arrow}</a>
-      <a class="btn btn-line" href="${BASE_PATH}/pvm/">قسم PVM ${arrow}</a>
-      <a class="btn btn-line" href="${BASE_PATH}/lina/">قسم Lina ${arrow}</a>
+      <a class="btn btn-line" href="${BASE_PATH}/products/pvm/">قسم PVM ${arrow}</a>
+      <a class="btn btn-line" href="${BASE_PATH}/products/lina/">قسم Lina ${arrow}</a>
     </div>
   </div>
 </section>`;

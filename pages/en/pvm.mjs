@@ -2,7 +2,7 @@ import { arrow, frame } from "../../gen/shell.mjs";
 import { productPage } from "../../gen/product.mjs";
 
 const DEMO = "https://bassem-moustafa-eg.github.io/bsvi-demo/";
-const A = "../../";
+const A = "../../../";
 
 const NAV = [
   ["#product", "Product", "product"],
@@ -184,7 +184,7 @@ const body = `
       </div>
       <div class="pattr-links">
         <a href="${A}en/index.html">${arrow}<span>BSVI Technology site<small>The company that builds PVM</small></span></a>
-        <a href="${A}en/lina/">${arrow}<span>The Lina section<small>The wedding-preparation app from the same company</small></span></a>
+        <a href="${A}en/products/lina/">${arrow}<span>The Lina section<small>The wedding-preparation app from the same company</small></span></a>
         <a href="${A}en/contact.html">${arrow}<span>Contact us<small>technologybsvi@gmail.com</small></span></a>
       </div>
     </div>
@@ -213,6 +213,6 @@ export default function () {
     title: "PVM — multi-branch business intelligence | BSVI Technology",
     desc: "Business intelligence for multi-branch organisations: one definition per indicator, two-level review and approval, branch health, early warning and Arabic PDF reports.",
     body,
-    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bsvi-technology.github.io/en/pvm/","sameAs":"https://bassem-moustafa-eg.github.io/bsvi-demo/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"Business intelligence for multi-branch organisations: one definition per indicator, review and approval, branch health and early warning.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bsvi-technology.github.io/en/products/pvm/","sameAs":"https://bassem-moustafa-eg.github.io/bsvi-demo/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"Business intelligence for multi-branch organisations: one definition per indicator, review and approval, branch health and early warning.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
   });
 }
