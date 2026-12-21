@@ -104,6 +104,13 @@ for (const file of pages) {
       continue;
     }
     const [path, hash] = href.split("#");
+    // /pvm/ and /lina/ are the two applications, published from their own
+    // repositories. The site links to them but does not build them, so a link
+    // there resolves on the live site and has no file in this build.
+    const resolved = path.startsWith("/")
+      ? path
+      : posix.normalize(posix.join(posix.dirname("/" + name), path));
+    if (/^\/(pvm|lina)\//.test(resolved)) { ok(); continue; }
     // A root-absolute link has to sit inside the path the site is published
     // under, or it leaves the site when Pages serves a project repository.
     const target = path.startsWith(BASE_PATH + "/")

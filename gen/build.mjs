@@ -43,18 +43,14 @@ const pages = [
  * or printed still land on the right section, and search engines are pointed at
  * the new address.
  *
- * The two stubs at pvm/index.html and lina/index.html are placeholders for the
- * applications. Once an app is deployed to its own path it replaces its stub,
- * and these two entries should be dropped from the build. */
+ * /pvm/ and /lina/ themselves are the two applications, published from their
+ * own repositories, so the site writes nothing at those paths: no stub sits
+ * under an app. */
 const redirects = [
   ["pvm.html", "products/pvm/", "ar", "PVM"],
   ["lina.html", "products/lina/", "ar", "Lina"],
   ["en/pvm.html", "products/pvm/", "en", "PVM"],
   ["en/lina.html", "products/lina/", "en", "Lina"],
-  ["pvm/index.html", "products/pvm/", "ar", "PVM"],
-  ["lina/index.html", "products/lina/", "ar", "Lina"],
-  ["en/pvm/index.html", "products/pvm/", "en", "PVM"],
-  ["en/lina/index.html", "products/lina/", "en", "Lina"],
 ];
 
 function put(path, content) {

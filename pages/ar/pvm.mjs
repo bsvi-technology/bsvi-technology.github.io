@@ -1,7 +1,7 @@
 import { arrow, frame } from "../../gen/shell.mjs";
 import { productPage } from "../../gen/product.mjs";
 
-const DEMO = "https://bassem-moustafa-eg.github.io/bsvi-demo/";
+const DEMO = "/pvm/";
 const A = "../../";
 
 const NAV = [
@@ -34,7 +34,7 @@ const body = `
         ${frame({
           src: `${A}assets/img/pvm-overview.png`,
           alt: "لوحة المؤسسة في PVM",
-          url: "bsvi-demo · لوحة المؤسسة", eager: true,
+          url: "pvm · لوحة المؤسسة", eager: true,
           caption: `<b>بيئة العرض</b><span>«الواحة للتجارة» — 18 فرعًا، بيانات افتراضية.</span>`,
         })}
       </div>
@@ -91,11 +91,11 @@ const body = `
       <p class="lede">لقطات من نفس حساب العرض اللي تحت، على مؤسسة «الواحة للتجارة» التجريبية: 18 فرعًا، وكل البيانات افتراضية.</p>
     </div>
     <div class="pshots">
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-overview.png`, alt: "لوحة المؤسسة: صحة الفروع وأهم خمس ملاحظات والمؤشر المركب", url: "bsvi-demo · لوحة المؤسسة", caption: `<b>لوحة المؤسسة</b><span>صحة الفروع، وأهم خمس ملاحظات محتاجة قرار، والمؤشر المركب، في شاشة واحدة.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-branch-health.png`, alt: "صحة الفروع: مقارنة بين فروع مختلفة الحجم", url: "bsvi-demo · صحة الفروع", caption: `<b>صحة الفروع</b><span>مقارنة عادلة بين فروع مختلفة الحجم: درجة الصحة ونسبة التحصيل والمتعثر أكثر من 30 يوم.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-early-warning.png`, alt: "الإنذار المبكر: تنبيهات مرتبة بالمحافظة", url: "bsvi-demo · الإنذار المبكر", caption: `<b>الإنذار المبكر</b><span>تنبيهات مرتبة بالمحافظة، كل تنبيه بالسبب والخطوة المقترحة.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-manager-brief.png`, alt: "موجز المدير: ملخص جاهز للاجتماع", url: "bsvi-demo · موجز المدير", caption: `<b>موجز المدير</b><span>ملخص جاهز للاجتماع، وكل رقم فيه بحسابه ومسؤوله.</span>` })}</div>
-      <div class="shot wide reveal">${frame({ eager: true, src: `${A}assets/img/pvm-close.png`, alt: "الإقفال الشهري: الإيراد والتسويات وسجل التعديل", url: "bsvi-demo · الإقفال الشهري", caption: `<b>الإقفال الشهري</b><span>الإيراد والتسويات وسجل التعديل وفارق الإقفال، في شاشة واحدة مقفولة بالتاريخ.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-overview.png`, alt: "لوحة المؤسسة: صحة الفروع وأهم خمس ملاحظات والمؤشر المركب", url: "pvm · لوحة المؤسسة", caption: `<b>لوحة المؤسسة</b><span>صحة الفروع، وأهم خمس ملاحظات محتاجة قرار، والمؤشر المركب، في شاشة واحدة.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-branch-health.png`, alt: "صحة الفروع: مقارنة بين فروع مختلفة الحجم", url: "pvm · صحة الفروع", caption: `<b>صحة الفروع</b><span>مقارنة عادلة بين فروع مختلفة الحجم: درجة الصحة ونسبة التحصيل والمتعثر أكثر من 30 يوم.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-early-warning.png`, alt: "الإنذار المبكر: تنبيهات مرتبة بالمحافظة", url: "pvm · الإنذار المبكر", caption: `<b>الإنذار المبكر</b><span>تنبيهات مرتبة بالمحافظة، كل تنبيه بالسبب والخطوة المقترحة.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-manager-brief.png`, alt: "موجز المدير: ملخص جاهز للاجتماع", url: "pvm · موجز المدير", caption: `<b>موجز المدير</b><span>ملخص جاهز للاجتماع، وكل رقم فيه بحسابه ومسؤوله.</span>` })}</div>
+      <div class="shot wide reveal">${frame({ eager: true, src: `${A}assets/img/pvm-close.png`, alt: "الإقفال الشهري: الإيراد والتسويات وسجل التعديل", url: "pvm · الإقفال الشهري", caption: `<b>الإقفال الشهري</b><span>الإيراد والتسويات وسجل التعديل وفارق الإقفال، في شاشة واحدة مقفولة بالتاريخ.</span>` })}</div>
     </div>
   </div>
 </section>
@@ -209,10 +209,10 @@ export default function () {
     lang: "ar",
     navKey: "product",
     nav: NAV,
-    cta: { href: DEMO, label: "النسخة التجريبية", external: true },
+    cta: { href: DEMO, label: "النسخة التجريبية", external: false },
     title: "PVM — ذكاء أعمال متعدد الفروع | BSVI Technology",
     desc: "PVM منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد بمستويين، صحة الفرع، إنذار مبكر، وتقارير PDF عربية.",
     body,
-    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bsvi-technology.github.io/products/pvm/","sameAs":"https://bassem-moustafa-eg.github.io/bsvi-demo/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد، صحة الفرع، وإنذار مبكر.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bsvi-technology.github.io/products/pvm/","sameAs":"https://bsvi-technology.github.io/pvm/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد، صحة الفرع، وإنذار مبكر.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
   });
 }

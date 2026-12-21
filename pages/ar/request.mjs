@@ -50,7 +50,7 @@ const body = `
         </ul>
         <hr class="hair" style="margin-block:6px">
         <p style="font-size:.9rem">مستعجل؟ افتح البيئة التجريبية دلوقتي وشوف البرنامج على بيانات نموذجية.</p>
-        <a class="btn btn-line btn-sm" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">افتح النسخة التجريبية ${arrow}</a>
+        <a class="btn btn-line btn-sm" href="/pvm/">افتح النسخة التجريبية ${arrow}</a>
         <a class="mail-link" href="mailto:technologybsvi@gmail.com">technologybsvi@gmail.com</a>
       </aside>
     </div>

@@ -21,7 +21,7 @@ const body = `
       ${frame({
         src: "../assets/img/pvm-overview.png",
         alt: "The PVM organisation dashboard: branch health, key observations and the composite indicator",
-        url: "bsvi-demo · organisation dashboard", eager: true,
+        url: "pvm · organisation dashboard", eager: true,
         caption: `<b>PVM</b><span>The organisation dashboard in the demo environment: 18 branches, all data fictional.</span>`,
       })}
       <figure class="hero-phone">
@@ -62,14 +62,14 @@ const body = `
         </div>
         <div class="btn-row" style="margin-top:20px">
           <a class="btn btn-solid" href="products/pvm/">Enter the PVM section ${arrow}</a>
-          <a class="btn btn-line" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">Open the demo ${arrow}</a>
+          <a class="btn btn-line" href="/pvm/">Open the demo ${arrow}</a>
         </div>
       </div>
       <div class="split-media">
         ${frame({
           src: "../assets/img/pvm-manager-brief.png",
           alt: "The PVM manager brief: the numbers and variances that matter on one screen",
-          url: "bsvi-demo · manager brief", eager: true,
+          url: "pvm · manager brief", eager: true,
         })}
       </div>
     </div>
@@ -87,7 +87,7 @@ const body = `
         </div>
         <div class="btn-row" style="margin-top:20px">
           <a class="btn btn-solid" href="products/lina/">Enter the Lina section ${arrow}</a>
-          <a class="btn btn-line" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">Open Lina ${arrow}</a>
+          <a class="btn btn-line" href="/lina/">Open Lina ${arrow}</a>
         </div>
       </div>
       <div class="split-media">
@@ -170,8 +170,8 @@ const body = `
     <h2>Want to see the product on your numbers?</h2>
     <p>Open the PVM demo and walk a full cycle: entry, review, approval, report. Or try Lina on your phone in a minute.</p>
     <div class="btn-row">
-      <a class="btn btn-solid" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">Open the demo ${arrow}</a>
-      <a class="btn btn-line" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">Open Lina ${arrow}</a>
+      <a class="btn btn-solid" href="/pvm/">Open the demo ${arrow}</a>
+      <a class="btn btn-line" href="/lina/">Open Lina ${arrow}</a>
     </div>
   </div>
 </section>

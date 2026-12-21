@@ -19,16 +19,16 @@ export const PRODUCTS = {
     logo: "pvm-logo",
     logoW: 281,
     logoH: 40,
-    app: "https://bassem-moustafa-eg.github.io/bsvi-demo/",
-    appLabel: { ar: "افتح النسخة التجريبية", en: "Open the demo" },
+    app: "/pvm/",
+    appLabel: { ar: "افتح تطبيق PVM", en: "Open the PVM app" },
   },
   lina: {
     name: "Lina",
     logo: "lina-logo",
     logoW: 221,
     logoH: 40,
-    app: "https://lina-qaema.surge.sh/",
-    appLabel: { ar: "افتح التطبيق", en: "Open the app" },
+    app: "/lina/",
+    appLabel: { ar: "افتح تطبيق Lina", en: "Open the Lina app" },
   },
 };
 

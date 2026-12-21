@@ -22,7 +22,7 @@ const body = `
         <p class="eyebrow eyebrow--plain">تجربة</p>
         <h3>بيئة PVM التجريبية</h3>
         <p>مؤسسة عرض بـ18 فرعًا وبيانات وهمية، تفتحها من غير حساب. أحسن طريقة للحكم على المنتج إنك تشوفه شغال قبل أي اجتماع.</p>
-        <div class="card-foot"><a class="link-arrow ext" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">افتح البيئة التجريبية ${arrow}</a></div>
+        <div class="card-foot"><a class="link-arrow" href="/pvm/">افتح البيئة التجريبية ${arrow}</a></div>
       </article>
       <article class="card reveal">
         <p class="eyebrow eyebrow--plain">بحث</p>

@@ -41,8 +41,8 @@ const T = {
     footCompany: "الشركة",
     footPvm: "PVM — ذكاء الأعمال",
     footLina: "Lina — تجهيز الجواز",
-    footDemo: "النسخة التجريبية من PVM",
-    footLinaSite: "موقع Lina",
+    footDemo: "تطبيق PVM",
+    footLinaSite: "تطبيق Lina",
     footAbout: "عن الشركة والمنهج",
     footIndustries: "القطاعات",
     footResources: "الموارد والمصطلحات",
@@ -65,8 +65,8 @@ const T = {
     footCompany: "Company",
     footPvm: "PVM — business intelligence",
     footLina: "Lina — wedding preparation",
-    footDemo: "PVM demo environment",
-    footLinaSite: "Lina site",
+    footDemo: "PVM app",
+    footLinaSite: "Lina app",
     footAbout: "About and method",
     footIndustries: "Industries",
     footResources: "Resources and glossary",
@@ -145,8 +145,8 @@ export function page({ lang = "ar", file, title, desc, navKey, body, ogType = "w
         <h4>${t.footProducts}</h4>
         <a href="products/pvm/">${t.footPvm}</a>
         <a href="products/lina/">${t.footLina}</a>
-        <a class="ext" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">${t.footDemo}${EXT}</a>
-        <a class="ext" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">${t.footLinaSite}${EXT}</a>
+        <a href="/pvm/">${t.footDemo}</a>
+        <a href="/lina/">${t.footLinaSite}</a>
       </div>
       <div class="foot-col">
         <h4>${t.footCompany}</h4>

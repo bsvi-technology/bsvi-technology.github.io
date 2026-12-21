@@ -1,7 +1,7 @@
 import { arrow, frame } from "../../gen/shell.mjs";
 import { productPage } from "../../gen/product.mjs";
 
-const DEMO = "https://bassem-moustafa-eg.github.io/bsvi-demo/";
+const DEMO = "/pvm/";
 const A = "../../../";
 
 const NAV = [
@@ -34,7 +34,7 @@ const body = `
         ${frame({
           src: `${A}assets/img/pvm-overview.png`,
           alt: "PVM organisation dashboard",
-          url: "bsvi-demo · organisation dashboard", eager: true,
+          url: "pvm · organisation dashboard", eager: true,
           caption: `<b>Demo</b><span>Al-Waha Trading — 18 branches, fictional data.</span>`,
         })}
       </div>
@@ -91,11 +91,11 @@ const body = `
       <p class="lede">Screenshots from the demo account below, on the Al-Waha Trading demo organisation: 18 branches, all data fictional.</p>
     </div>
     <div class="pshots">
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-overview.png`, alt: "Organisation dashboard: branch health, top five issues, composite indicator", url: "bsvi-demo · dashboard", caption: `<b>Dashboard</b><span>Branch health, the five issues that need a decision, and the organisation's composite indicator on one screen.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-branch-health.png`, alt: "Branch health: comparison between branches of different size", url: "bsvi-demo · branch health", caption: `<b>Branch health</b><span>A fair comparison between branches of different size: health score, collection rate, and 30+ day delinquency.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-early-warning.png`, alt: "Early warning: alerts by governorate", url: "bsvi-demo · early warning", caption: `<b>Early warning</b><span>Alerts by governorate, each with its cause and the suggested next step.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-manager-brief.png`, alt: "Manager brief: a summary ready for the meeting", url: "bsvi-demo · manager brief", caption: `<b>Manager brief</b><span>A summary ready for the meeting, every figure with its calculation and its owner.</span>` })}</div>
-      <div class="shot wide reveal">${frame({ eager: true, src: `${A}assets/img/pvm-close.png`, alt: "Monthly close: revenue, adjustments, change log and closing difference", url: "bsvi-demo · monthly close", caption: `<b>Monthly close</b><span>Revenue, adjustments, change log and closing difference, on one screen closed by date.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-overview.png`, alt: "Organisation dashboard: branch health, top five issues, composite indicator", url: "pvm · dashboard", caption: `<b>Dashboard</b><span>Branch health, the five issues that need a decision, and the organisation's composite indicator on one screen.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-branch-health.png`, alt: "Branch health: comparison between branches of different size", url: "pvm · branch health", caption: `<b>Branch health</b><span>A fair comparison between branches of different size: health score, collection rate, and 30+ day delinquency.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-early-warning.png`, alt: "Early warning: alerts by governorate", url: "pvm · early warning", caption: `<b>Early warning</b><span>Alerts by governorate, each with its cause and the suggested next step.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-manager-brief.png`, alt: "Manager brief: a summary ready for the meeting", url: "pvm · manager brief", caption: `<b>Manager brief</b><span>A summary ready for the meeting, every figure with its calculation and its owner.</span>` })}</div>
+      <div class="shot wide reveal">${frame({ eager: true, src: `${A}assets/img/pvm-close.png`, alt: "Monthly close: revenue, adjustments, change log and closing difference", url: "pvm · monthly close", caption: `<b>Monthly close</b><span>Revenue, adjustments, change log and closing difference, on one screen closed by date.</span>` })}</div>
     </div>
   </div>
 </section>
@@ -209,10 +209,10 @@ export default function () {
     lang: "en",
     navKey: "product",
     nav: NAV,
-    cta: { href: DEMO, label: "Demo", external: true },
+    cta: { href: DEMO, label: "Demo", external: false },
     title: "PVM — multi-branch business intelligence | BSVI Technology",
     desc: "Business intelligence for multi-branch organisations: one definition per indicator, two-level review and approval, branch health, early warning and Arabic PDF reports.",
     body,
-    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bsvi-technology.github.io/en/products/pvm/","sameAs":"https://bassem-moustafa-eg.github.io/bsvi-demo/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"Business intelligence for multi-branch organisations: one definition per indicator, review and approval, branch health and early warning.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bsvi-technology.github.io/en/products/pvm/","sameAs":"https://bsvi-technology.github.io/pvm/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"Business intelligence for multi-branch organisations: one definition per indicator, review and approval, branch health and early warning.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
   });
 }

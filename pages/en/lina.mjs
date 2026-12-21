@@ -1,7 +1,7 @@
 import { arrow, frame } from "../../gen/shell.mjs";
 import { productPage } from "../../gen/product.mjs";
 
-const APP = "https://lina-qaema.surge.sh/";
+const APP = "/lina/";
 const SAMPLE = "https://lina-qaema.surge.sh/sample/lina-deed-sample-ar.pdf";
 const A = "../../../";
 
@@ -195,10 +195,10 @@ export default function () {
     lang: "en",
     navKey: "product",
     nav: NAV,
-    cta: { href: APP, label: "Open the app", external: true },
+    cta: { href: APP, label: "Open the app", external: false },
     title: "Lina — the wedding preparation list | BSVI Technology",
     desc: "Lina is a free app for wedding preparation: items, budget, gold and warranties in one list, a possession-list PDF, and it works offline on a phone.",
     body,
-    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lina","url":"https://bsvi-technology.github.io/en/products/lina/","sameAs":"https://lina-qaema.surge.sh/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"The wedding preparation list for you and your partner: budget, purchases, possession list and warranties in one place.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lina","url":"https://bsvi-technology.github.io/en/products/lina/","sameAs":"https://bsvi-technology.github.io/lina/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"The wedding preparation list for you and your partner: budget, purchases, possession list and warranties in one place.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
   });
 }
