@@ -5,7 +5,7 @@
  */
 import { writeFileSync, mkdirSync, cpSync, readFileSync, rmSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { page, arrow } from "./shell.mjs";
+import { page, arrow, SITE, BASE_PATH } from "./shell.mjs";
 
 const ROOT = process.cwd();
 const OUT = join(ROOT, "site");
@@ -49,11 +49,11 @@ const body404 = `
     <p class="mono" style="color:var(--accent)">404</p>
     <h1 style="margin-top:14px">الصفحة مش موجودة</h1>
     <p class="lede" style="margin:16px auto 0">يمكن اللينك قديم أو اتكتب غلط. ارجع للرئيسية، أو شوف منتجاتنا.</p>
-    <p class="lede" style="margin:8px auto 0;font-size:.95rem">This page does not exist. <a href="/en/index.html" style="color:var(--accent)">English site</a></p>
+    <p class="lede" style="margin:8px auto 0;font-size:.95rem">This page does not exist. <a href="${BASE_PATH}/en/index.html" style="color:var(--accent)">English site</a></p>
     <div class="btn-row" style="justify-content:center;margin-top:26px">
-      <a class="btn btn-solid" href="/index.html">الرئيسية ${arrow}</a>
-      <a class="btn btn-line" href="/pvm.html">PVM ${arrow}</a>
-      <a class="btn btn-line" href="/lina.html">Lina ${arrow}</a>
+      <a class="btn btn-solid" href="${BASE_PATH}/index.html">الرئيسية ${arrow}</a>
+      <a class="btn btn-line" href="${BASE_PATH}/pvm.html">PVM ${arrow}</a>
+      <a class="btn btn-line" href="${BASE_PATH}/lina.html">Lina ${arrow}</a>
     </div>
   </div>
 </section>`;
@@ -65,17 +65,17 @@ put(join(OUT, "404.html"), page({
 }));
 
 /* ---------- robots + sitemap ---------- */
-put(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: https://bsvi-technology.surge.sh/sitemap.xml\n`);
+put(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 const urls = pages
   .map(([mod, dir]) => `${dir}${mod.split("/")[1].replace(".mjs", ".html")}`)
-  .map((f) => `https://bsvi-technology.surge.sh/${f}`);
+  .map((f) => `${SITE}/${f}`);
 const today = new Date().toISOString().slice(0, 10);
 put(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.map((u) => {
   const ar = u.includes("/en/") ? u.replace("/en/", "/") : u;
-  const en = u.includes("/en/") ? u : u.replace("https://bsvi-technology.surge.sh/", "https://bsvi-technology.surge.sh/en/");
+  const en = u.includes("/en/") ? u : u.replace(`${SITE}/`, `${SITE}/en/`);
   return `  <url><loc>${u}</loc><lastmod>${today}</lastmod><xhtml:link rel="alternate" hreflang="ar" href="${ar}"/><xhtml:link rel="alternate" hreflang="en" href="${en}"/></url>`;
 }).join("\n")}
 </urlset>
@@ -91,5 +91,9 @@ for (const dir of ["fonts", "img", "files", "brand"]) {
   cpSync(join(ROOT, "assets", dir), join(OUT, "assets", dir), { recursive: true });
 }
 cpSync(join(ROOT, "assets/brand/favicon.svg"), join(OUT, "assets/favicon.svg"));
+
+/* Pages serves the uploaded artifact as-is; .nojekyll also keeps a plain
+ * branch deploy from running the files through Jekyll. */
+put(join(OUT, ".nojekyll"), "");
 
 console.log("done: site/ written");
