@@ -126,7 +126,7 @@ export function page({ lang = "ar", file, title, desc, navKey, body, ogType = "w
       </button>
       <nav class="nav-links" id="navLinks" aria-label="${t.menu}">
         ${navItems}
-        <a class="nav-lang" href="${otherHref}" hreflang="${other}" lang="${other}" dir="${other === "ar" ? "rtl" : "ltr"}" title="${ot.langTitle}">${other === "en" ? "EN" : "AR"}</a>
+        <a class="nav-lang" href="${otherHref}" hreflang="${other}" lang="${other}" dir="${other === "ar" ? "rtl" : "ltr"}" title="${t.langTitle}">${other === "en" ? "EN" : "AR"}</a>
         <a class="nav-cta${navKey === "contact" ? " active" : ""}" href="contact.html">${t.contact}</a>
       </nav>
     </div>

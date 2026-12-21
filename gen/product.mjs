@@ -154,7 +154,7 @@ export function productPage({
       </button>
       <nav class="pnav" id="navLinks" aria-label="${t.productNav}">
         ${navItems}
-        <a class="pnav-lang" href="${otherHref}" hreflang="${other}" lang="${other}" dir="${other === "ar" ? "rtl" : "ltr"}" title="${T[other].langTitle}">${T[other].langLabel}</a>
+        <a class="pnav-lang" href="${otherHref}" hreflang="${other}" lang="${other}" dir="${other === "ar" ? "rtl" : "ltr"}" title="${t.langTitle}">${t.langLabel}</a>
         <a class="pnav-cta" href="${cta.href}"${cta.external ? ' target="_blank" rel="noopener"' : ""}>${cta.label}${arrow}</a>
       </nav>
     </div>
