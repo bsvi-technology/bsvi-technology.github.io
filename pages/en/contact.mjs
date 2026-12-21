@@ -26,9 +26,12 @@ const body = `
           <textarea id="message" name="message" rows="6" maxlength="2000" placeholder="Write your message here…" required></textarea>
         </div>
         <div class="hp" aria-hidden="true"><label>hp<input name="hp" type="text" tabindex="-1" autocomplete="off"></label></div>
-        <input type="hidden" name="t" value="">
-        <button class="btn btn-solid" id="sendBtn" type="submit">Send message ${arrow}</button>
-        <p class="form-note">We use these details only to reply to you.</p>
+                <div class="consent">
+          <input id="consent" name="consent" type="checkbox" required>
+          <label for="consent">I agree to my details being processed as described in the <a href="privacy.html">privacy policy</a>, to answer this request only.</label>
+        </div>
+<button class="btn btn-solid" id="sendBtn" type="submit">Send message ${arrow}</button>
+        <p class="form-note">We use these details only to reply to you. No marketing email. Details in the <a href="privacy.html">privacy policy</a>.</p>
         <div class="form-state success" id="okBox" hidden role="status"><b>✓</b><span>Your message arrived. We will reply to the email you gave us.</span></div>
         <div class="form-state error" id="errBox" hidden role="alert"><b>!</b><span>We could not send your message right now. Try again, or email us directly at technologybsvi@gmail.com.</span></div>
       </form>
