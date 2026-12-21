@@ -148,7 +148,7 @@ export default function () {
     navKey: "home",
     title: "BSVI Technology — management systems and business intelligence",
     desc: "BSVI Technology builds management and business-intelligence systems: PVM for multi-branch intelligence and Lina for wedding preparation. Arabic first, governed data.",
-    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.surge.sh/en/","logo":"https://bsvi-technology.surge.sh/assets/brand/bsvi-logo.svg","email":"technologybsvi@gmail.com","description":"Management systems and business intelligence: PVM for multi-branch intelligence, Lina for wedding preparation.","sameAs":["https://doi.org/10.5281/zenodo.21322774"]}</script>`,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BSVI Technology","url":"https://bassem-moustafa-eg.github.io/bsvi-site/en/","logo":"https://bassem-moustafa-eg.github.io/bsvi-site/assets/brand/bsvi-logo.svg","email":"technologybsvi@gmail.com","description":"Management systems and business intelligence: PVM for multi-branch intelligence, Lina for wedding preparation.","sameAs":["https://doi.org/10.5281/zenodo.21322774"]}</script>`,
     body,
   });
 }
