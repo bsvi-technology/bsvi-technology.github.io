@@ -17,13 +17,16 @@ const body = `
         <span>مراجعة واعتماد قبل أي قرار</span>
       </div>
     </div>
-    <div class="hero-figure reveal">
+    <div class="hero-stack reveal">
       ${frame({
         src: "assets/img/pvm-overview.png",
         alt: "لوحة المؤسسة في PVM: صحة الفروع وأهم الملاحظات والمؤشر المركب",
         url: "bsvi-demo · لوحة المؤسسة",
-        caption: `<b>PVM</b><span>لوحة المؤسسة في البيئة التجريبية — 18 فرعًا في 9 محافظات، وكل البيانات افتراضية.</span>`,
+        caption: `<b>PVM</b><span>لوحة المؤسسة في البيئة التجريبية — 18 فرعًا، وكل البيانات افتراضية.</span>`,
       })}
+      <figure class="hero-phone">
+        <img src="assets/img/lina-mobile.png" alt="تطبيق Lina على الموبايل: الميزانية والبنود" width="420" height="860" loading="lazy" decoding="async">
+      </figure>
     </div>
   </div>
 </section>
@@ -45,41 +48,91 @@ const body = `
       <h2>برنامجان، كل واحد بمشكلة واضحة</h2>
       <p class="lede">منصة للمؤسسات، وتطبيق للبيت. الاتنين مبنيين على نفس المنهج: تعريفات ثابتة، حساب مفتوح، وقرار يقدر أي حد يراجعه.</p>
     </div>
-    <div class="grid g2">
-      <article class="card reveal">
-        <span class="card-accent card-accent--pvm"></span>
-        <div class="card-top">
-          <span class="dual-logo"><img class="logo-main" src="assets/brand/pvm-logo.svg" alt="PVM — Business Intelligence" width="290" height="40"><img class="logo-ink" src="assets/brand/pvm-logo-ink.svg" alt="" aria-hidden="true" width="290" height="40"></span>
-          <span class="badge">للمؤسسات</span>
-        </div>
+
+    <div class="split reveal">
+      <div class="split-copy">
+        <p class="eyebrow eyebrow--plain">للمؤسسات · PVM</p>
         <h3>أرقام الفروع في سجل واحد</h3>
         <p>ذكاء أعمال للمؤسسات اللي بتدير أكتر من فرع: بتجمع إدخالات الفروع، بتمررها على مراجعة واعتماد بمستويين، وبتطلع منها مؤشرات وتقارير تقدر تبني عليها قرار.</p>
-        <ul class="flist">
-          <li>مؤشر بتعريف واحد على مستوى المؤسسة، فأي رقم في أي شاشة بيرجع لنفس التعريف.</li>
-          <li>صحة الفرع، إنذار مبكر، وخطط عمل مربوطة بالانحراف ومسؤول وموعد إغلاق.</li>
-          <li>تقارير PDF عربية بمقاس A4، وروابط عرض للمستثمرين، وواجهة عربي وإنجليزي.</li>
-        </ul>
-        <div class="card-foot">
-          <a class="link-arrow" href="pvm.html">اعرف أكتر عن PVM ${arrow}</a>
+        <div class="split-tags">
+          <span class="pill">صحة فرع</span>
+          <span class="pill">إنذار مبكر</span>
+          <span class="pill">مراجعة واعتماد</span>
+          <span class="pill">تقارير PDF عربية</span>
         </div>
-      </article>
-      <article class="card reveal">
-        <span class="card-accent card-accent--lina"></span>
-        <div class="card-top">
-          <span class="dual-logo"><img class="logo-main" src="assets/brand/lina-logo.svg" alt="Lina — Wedding List" width="240" height="40"><img class="logo-ink" src="assets/brand/lina-logo-ink.svg" alt="" aria-hidden="true" width="240" height="40"></span>
-          <span class="badge">للأفراد · مجاني</span>
+        <div class="btn-row" style="margin-top:20px">
+          <a class="btn btn-solid" href="pvm.html">اعرف أكتر عن PVM ${arrow}</a>
+          <a class="btn btn-line" href="https://bassem-moustafa-eg.github.io/bsvi-demo/" target="_blank" rel="noopener">افتح البيئة التجريبية ${arrow}</a>
         </div>
+      </div>
+      <div class="split-media">
+        ${frame({
+          src: "assets/img/pvm-manager-brief.png",
+          alt: "ملخص المدير في PVM: أهم الأرقام والانحرافات في شاشة واحدة",
+          url: "bsvi-demo · ملخص المدير",
+        })}
+      </div>
+    </div>
+
+    <div class="split split--flip reveal">
+      <div class="split-copy">
+        <p class="eyebrow eyebrow--plain">للأفراد · Lina</p>
         <h3>قايمة تجهيز الجواز على الموبايل</h3>
         <p>البنود والميزانية والذهب والضمانات في قايمة واحدة، وورقة منقولات تطلع من بياناتكم الحقيقية. بيتثبت على الشاشة الرئيسية ويشتغل من غير نت.</p>
-        <ul class="flist">
-          <li>بنود جاهزة لكل قسم، وميزانية تتحدث لوحدها مع كل بند، ومسؤول لكل بند.</li>
-          <li>الذهب بالوزن والعيار، والضمانات بصور وتنبيهات قبل ما تنتهي.</li>
-          <li>قايمة منقولات PDF، وربط حساب شريكك بكود، ودليل تجار حسب محافظتك.</li>
-        </ul>
-        <div class="card-foot">
-          <a class="link-arrow" href="lina.html">اعرف أكتر عن Lina ${arrow}</a>
+        <div class="split-tags">
+          <span class="pill">ميزانية تتحدث لوحدها</span>
+          <span class="pill">ذهب بالوزن والعيار</span>
+          <span class="pill">قايمة منقولات PDF</span>
+          <span class="pill">مجاني</span>
         </div>
-      </article>
+        <div class="btn-row" style="margin-top:20px">
+          <a class="btn btn-solid" href="lina.html">اعرف أكتر عن Lina ${arrow}</a>
+          <a class="btn btn-line" href="https://lina-qaema.surge.sh/" target="_blank" rel="noopener">افتح Lina ${arrow}</a>
+        </div>
+      </div>
+      <div class="split-media">
+        ${frame({
+          src: "assets/img/lina-app-home.png",
+          alt: "الشاشة الرئيسية في تطبيق Lina: الميزانية وإجمالي القايمة والبنود مقسومة على الأقسام",
+          url: "lina-qaema · الرئيسية",
+        })}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section sector-band">
+  <div class="wrap sector-inner">
+    <div class="reveal">
+      <p class="eyebrow">02 — القطاع</p>
+      <h2 style="margin-top:14px">قطاع واحد بنشتغل فيه بجد.</h2>
+      <p class="lede" style="margin-top:16px">التمويل الأصغر والمؤسسات المالية غير المصرفية. ده القطاع اللي عندنا فيه تعريفات مؤشرات جاهزة وتجربة تشغيل، والباقي بنقول عنه قيد البحث.</p>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn btn-line" href="industries.html">القطاعات والخبرة ${arrow}</a>
+      </div>
+    </div>
+    <ul class="sector-list reveal">
+      <li><span class="dot"></span><span><b>المحفظة والتحصيل:</b> متأخرات وPAR ومعدل تحصيل بتعريف واحد على مستوى المؤسسة.</span></li>
+      <li><span class="dot"></span><span><b>الفروع والإنتاجية:</b> محفظة الفرع وعملاؤه مقارنة بفروع تانية على نفس الأساس.</span></li>
+      <li><span class="dot"></span><span><b>الرقابة والاعتماد:</b> إدخال ومراجعة واعتماد بسجل بيقول مين عمل إيه وإمتى.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="trust-head reveal">
+      <div>
+        <p class="eyebrow">03 — الأمان</p>
+        <h2 style="margin-top:12px">بنقول اللي متطبق، ونسكت عن اللي مش متطبق.</h2>
+      </div>
+      <a class="link-arrow" href="security.html">صفحة الأمان والثقة ${arrow}</a>
+    </div>
+    <div class="trust-strip reveal">
+      <div class="trust-item"><b>HTTPS على كل صفحة</b><span>ولا طلب واحد بيرجع لـHTTP. مفيش تحليلات ولا سكربتات خارجية.</span></div>
+      <div class="trust-item"><b>رسائلك مش مقروءة لزائر</b><span>مفتاح الموقع بيسمح بالإضافة بس، والقراءة المباشرة بترجع 401.</span></div>
+      <div class="trust-item"><b>تحقق على السيرفر</b><span>تسع قيود على المدخلات وحد للإرسال، مش تحقق في المتصفح بس.</span></div>
+      <div class="trust-item"><b>موافقة قبل الإرسال</b><span>مفيش رسالة بتتبعت من غير موافقة، وسياسة الخصوصية مكتوبة ومربوطة.</span></div>
     </div>
   </div>
 </section>
@@ -87,7 +140,7 @@ const body = `
 <section class="section band-paper">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">02 — طريقة العمل</p>
+      <p class="eyebrow">04 — طريقة العمل</p>
       <h2>أربع قواعد ثابتة في كل شاشة وكل رقم</h2>
     </div>
     <ol class="nlist reveal">
@@ -108,34 +161,6 @@ const body = `
         <div><h3>بدون تعقيد</h3><p>البرنامج يفتح من المتصفح، ويتثبت على الشاشة الرئيسية، وما يحتاج تدريب طويل ولا أجهزة خاصة.</p></div>
       </li>
     </ol>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">03 — من داخل المنتجات</p>
-      <h2>شاشات حقيقية، مش رسومات</h2>
-      <p class="lede">لقطات من نفس البيئة اللي هتفتحها بنفسك: مؤسسة تجريبية اسمها «الواحة للتجارة» بـ18 فرعًا، وتطبيق Lina على موبايل.</p>
-    </div>
-    <div class="shots">
-      <div class="shot reveal">
-        ${frame({
-          src: "assets/img/pvm-early-warning.png",
-          alt: "شاشة الإنذار المبكر في PVM: تنبيهات مرتبة بالمحافظة مع السبب والخطوة المقترحة",
-          url: "bsvi-demo · الإنذار المبكر",
-          caption: `<b>PVM</b><span>الإنذار المبكر: كل تنبيه بالسبب والخطوة المقترحة، قبل ما الانحراف يتحول إلى خسارة.</span>`,
-        })}
-      </div>
-      <div class="shot reveal">
-        ${frame({
-          src: "assets/img/lina-app-home.png",
-          alt: "الشاشة الرئيسية في تطبيق Lina: الميزانية وإجمالي القايمة والبنود مقسومة على الأقسام",
-          url: "lina-qaema · الرئيسية",
-          caption: `<b>Lina</b><span>الرئيسية داخل التطبيق: الميزانية، وفاضل منها، والبنود مقسومة على الأقسام.</span>`,
-        })}
-      </div>
-    </div>
   </div>
 </section>
 
