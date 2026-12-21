@@ -1,7 +1,19 @@
 # BSVI Technology — site source
 
-Source for https://bsvi-technology.surge.sh/ , the bilingual company site (Arabic at the root, English under `/en/`).
+Source for https://bassem-moustafa-eg.github.io/bsvi-site/ , the bilingual company site (Arabic at the root, English under `/en/`).
 This is the authored source and the build recipe. It contains no credentials, no tokens and no vault material.
+
+## Publishing
+
+GitHub Pages serves this repository at `https://bassem-moustafa-eg.github.io/bsvi-site/`,
+under a subpath rather than at a domain root. `gen/shell.mjs` holds that address in
+one place, `SITE_ORIGIN` plus `BASE_PATH`; every absolute URL the build writes
+(canonical, hreflang, `og:image`, sitemap, robots, the 404 links) comes from it, so
+moving the site again is a change there and nowhere else.
+
+Publishing is automatic. A push to `main` runs `.github/workflows/pages.yml`, which
+builds the site, runs the smoke test, and deploys `site/` to Pages only if the test
+passes. Nothing is deployed by hand, and the source directories are never served.
 
 ## Build
 
@@ -12,7 +24,7 @@ node gen/build.mjs
 ```
 
 That reads `src/`, `pages/` and `assets/`, and writes a complete, deployable site into `site/`.
-Deploy is a static upload of that folder to the host; nothing is server-rendered.
+That folder is what gets published; nothing is server-rendered.
 
 ### How source becomes output
 
