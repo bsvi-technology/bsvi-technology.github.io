@@ -62,7 +62,7 @@ const body = `
         </div>
         <div class="btn-row" style="margin-top:20px">
           <a class="btn btn-solid" href="products/pvm/">Enter the PVM section ${arrow}</a>
-          <a class="btn btn-line" href="/pvm/">Open the demo ${arrow}</a>
+          <a class="btn btn-line" href="/pvm/">Open the PVM app ${arrow}</a>
         </div>
       </div>
       <div class="split-media">
@@ -170,7 +170,7 @@ const body = `
     <h2>Want to see the product on your numbers?</h2>
     <p>Open the PVM demo and walk a full cycle: entry, review, approval, report. Or try Lina on your phone in a minute.</p>
     <div class="btn-row">
-      <a class="btn btn-solid" href="/pvm/">Open the demo ${arrow}</a>
+      <a class="btn btn-solid" href="/pvm/">Open the PVM app ${arrow}</a>
       <a class="btn btn-line" href="/lina/">Open Lina ${arrow}</a>
     </div>
   </div>

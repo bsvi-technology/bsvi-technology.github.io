@@ -62,7 +62,7 @@ const body = `
         </div>
         <div class="btn-row" style="margin-top:20px">
           <a class="btn btn-solid" href="products/pvm/">ادخل قسم PVM ${arrow}</a>
-          <a class="btn btn-line" href="/pvm/">افتح البيئة التجريبية ${arrow}</a>
+          <a class="btn btn-line" href="/pvm/">افتح تطبيق PVM ${arrow}</a>
         </div>
       </div>
       <div class="split-media">
@@ -168,9 +168,9 @@ const body = `
   <div class="wrap cta-inner reveal">
     <p class="eyebrow eyebrow--plain">جرّب بنفسك</p>
     <h2>عايز تشوف المنتج على أرقامك؟</h2>
-    <p>افتح البيئة التجريبية لـPVM وامشي على دورة كاملة: إدخال، مراجعة، اعتماد، وتقرير. أو جرّب Lina على موبايلك في دقيقة.</p>
+    <p>افتح تطبيق PVM لـPVM وامشي على دورة كاملة: إدخال، مراجعة، اعتماد، وتقرير. أو جرّب Lina على موبايلك في دقيقة.</p>
     <div class="btn-row">
-      <a class="btn btn-solid" href="/pvm/">افتح النسخة التجريبية ${arrow}</a>
+      <a class="btn btn-solid" href="/pvm/">افتح تطبيق PVM ${arrow}</a>
       <a class="btn btn-line" href="/lina/">افتح Lina ${arrow}</a>
     </div>
   </div>
