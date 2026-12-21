@@ -28,13 +28,13 @@ That folder is what gets published; nothing is server-rendered.
 
 ### How source becomes output
 
-- `pages/ar/*.mjs` and `pages/en/*.mjs` each export one function that returns the full HTML for one page. Page bodies live here as template strings; nothing is fetched at build time.
+- `pages/ar/*.mjs` and `pages/en/*.mjs` each export one function that returns the full HTML for one page. Page bodies live here as template strings; nothing is fetched at build time. The four product pages (`ar/pvm.mjs`, `ar/lina.mjs`, `en/pvm.mjs`, `en/lina.mjs`) build through `gen/product.mjs`, not the company shell: they are their own sections, at `/pvm/`, `/lina/`, `/en/pvm/` and `/en/lina/`.
 - `gen/shell.mjs` holds the page shell: `<head>`, metadata, the header, the footer, the theme bootstrap script, the language switch, the theme toggle, and the `frame()` helper used for the screenshot figures. `page()` wraps a body with the shell; `dualLogo()` renders the light/ink logo pair.
-- `src/style.1.css` and `src/style.2.css` are concatenated into `site/assets/style.css` in that order. Part 1 is tokens (light and dark palettes), the type scale, layout, header, buttons and hero. Part 2 is the rest of the components and the responsive rules.
+- `src/style.1.css`, `src/style.2.css` and `src/style.3.css` are concatenated into `site/assets/style.css` in that order. Part 1 is tokens (light and dark palettes), the type scale, layout, header, buttons and hero. Part 2 is the rest of the company components and the responsive rules. Part 3 is the product sections: their accents, headers, footers and type treatments, scoped to `body.prod`.
 - `src/app.js` becomes `site/assets/app.js`: mobile menu, reveal-on-scroll, copy buttons, the light/dark toggle and its persistence.
 - `assets/contact.js` is copied unchanged to `site/assets/contact.js`. It is the form handler that posts to the contact table; the contact and request pages load it.
 - `assets/fonts`, `assets/img`, `assets/files` and `assets/brand` are copied as they are.
-- `gen/build.mjs` also writes `404.html`, `robots.txt` and `sitemap.xml`.
+- `gen/build.mjs` also writes `404.html`, `robots.txt` and `sitemap.xml`, and the four redirect stubs at the product pages' old addresses (`/pvm.html`, `/lina.html`, `/en/pvm.html`, `/en/lina.html`). A stub answers with `noindex`, a canonical to the new section and an instant redirect, so a link that was already shared still lands on the right product.
 
 Two optional generators are included for completeness:
 
@@ -44,13 +44,16 @@ Two optional generators are included for completeness:
 ## Layout
 
 ```
-pages/ar/            six Arabic pages: index, pvm, lina, about, contact, request
-pages/en/            the same six in English
-gen/shell.mjs        shared head, header, footer, helpers
+pages/ar/            eleven Arabic pages: index, pvm, lina, about, contact, request,
+                     privacy, industries, security, resources, glossary
+pages/en/            the same eleven in English
+gen/shell.mjs        the company shell: head, header, footer, helpers
+gen/product.mjs      the product sections' shell: their own header, footer, nav
 gen/build.mjs        the build
 gen/logos.py         logo generator (optional)
 src/style.1.css      tokens, type, layout, header, buttons, hero
 src/style.2.css      components, forms, footer, responsive
+src/style.3.css      the two product sections: accents, headers, footers
 src/app.js           interface behaviour, including the theme toggle
 assets/brand/        BSVI, PVM and Lina lockups and marks, each in a light-text and an ink version
 assets/fonts/        IBM Plex Sans Arabic and IBM Plex Mono, self-hosted woff2

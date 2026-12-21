@@ -45,6 +45,9 @@ for (const file of pages) {
 
   const one = (re) => (html.match(re) || [])[1] || "";
   const noindex = /<meta\s+name="robots"\s+content="[^"]*noindex/i.test(html);
+  /* A moved address is a redirect stub, not a page: it says where it went,
+   * asks not to be indexed and is kept out of the sitemap. */
+  const isRedirect = /<meta\s+http-equiv="refresh"/i.test(html);
   const title = one(/<title>([^<]+)<\/title>/i);
   if (!title) fail(name, "no <title>"); else ok();
   if (!noindex && title.length > 65) fail(name, `title is ${title.length} characters, longer than a search result shows`); else ok();
@@ -118,8 +121,16 @@ for (const file of pages) {
     }
   }
 
-  // Nothing but the 404 may ask not to be indexed.
-  if (noindex && name !== "404.html") fail(name, "asks search engines not to index it"); else ok();
+  // Nothing but the 404 and the redirect stubs may ask not to be indexed.
+  if (noindex && name !== "404.html" && !isRedirect) fail(name, "asks search engines not to index it"); else ok();
+
+  // A redirect stub must name the address it now serves, in both forms.
+  if (isRedirect) {
+    const target = one(/<meta\s+http-equiv="refresh"\s+content="[^"]*url=([^"]+)"/i);
+    if (!target) fail(name, "redirect stub has no target");
+    else if (!existsSync(join(dirname(file), target))) fail(name, `redirect target does not exist: ${target}`);
+    else ok();
+  }
 
   // Nothing may still point at the address the site was published at before.
   if (/bsvi-technology\.surge\.sh/i.test(html)) fail(name, "still names the retired surge.sh address"); else ok();
@@ -131,13 +142,18 @@ for (const file of pages) {
 
 // The sitemap and the built pages must agree.
 const sitemap = readFileSync(join(SITE, "sitemap.xml"), "utf8");
-const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE_ORIGIN + "/", ""));
-const expected = pages.map(rel).filter((p) => p !== "404.html");
+const isRedirectFile = (p) => /<meta\s+http-equiv="refresh"/i.test(readFileSync(join(SITE, p), "utf8"));
+/* A directory address in the sitemap is the index.html it serves. */
+const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)]
+  .map((m) => m[1].replace(SITE_ORIGIN + "/", ""))
+  .map((p) => (p === "" ? "index.html" : p.endsWith("/") ? `${p}index.html` : p));
+const expected = pages.map(rel).filter((p) => p !== "404.html" && !isRedirectFile(p));
 for (const p of expected) {
   if (!listed.includes(p)) fail("sitemap.xml", `missing ${p}`); else ok();
 }
 for (const p of listed) {
   if (!existsSync(join(SITE, p))) fail("sitemap.xml", `lists ${p}, which is not built`);
+  else if (isRedirectFile(p)) fail("sitemap.xml", `lists ${p}, which only redirects`);
   else if (/<meta\s+name="robots"\s+content="[^"]*noindex/i.test(readFileSync(join(SITE, p), "utf8"))) fail("sitemap.xml", `lists ${p}, which asks not to be indexed`);
   else ok();
 }

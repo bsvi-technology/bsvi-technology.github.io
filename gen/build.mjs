@@ -10,29 +10,41 @@ import { page, arrow, SITE, BASE_PATH } from "./shell.mjs";
 const ROOT = process.cwd();
 const OUT = join(ROOT, "site");
 
+/* [source module, path written inside site/] */
 const pages = [
-  ["ar/index.mjs", ""],
-  ["ar/pvm.mjs", ""],
-  ["ar/lina.mjs", ""],
-  ["ar/about.mjs", ""],
-  ["ar/contact.mjs", ""],
-  ["ar/request.mjs", ""],
-  ["ar/privacy.mjs", ""],
-  ["ar/industries.mjs", ""],
-  ["ar/security.mjs", ""],
-  ["ar/resources.mjs", ""],
-  ["ar/glossary.mjs", ""],
-  ["en/index.mjs", "en/"],
-  ["en/pvm.mjs", "en/"],
-  ["en/lina.mjs", "en/"],
-  ["en/about.mjs", "en/"],
-  ["en/contact.mjs", "en/"],
-  ["en/request.mjs", "en/"],
-  ["en/privacy.mjs", "en/"],
-  ["en/industries.mjs", "en/"],
-  ["en/security.mjs", "en/"],
-  ["en/resources.mjs", "en/"],
-  ["en/glossary.mjs", "en/"],
+  ["ar/index.mjs", "index.html"],
+  ["ar/pvm.mjs", "pvm/index.html"],
+  ["ar/lina.mjs", "lina/index.html"],
+  ["ar/about.mjs", "about.html"],
+  ["ar/contact.mjs", "contact.html"],
+  ["ar/request.mjs", "request.html"],
+  ["ar/privacy.mjs", "privacy.html"],
+  ["ar/industries.mjs", "industries.html"],
+  ["ar/security.mjs", "security.html"],
+  ["ar/resources.mjs", "resources.html"],
+  ["ar/glossary.mjs", "glossary.html"],
+  ["en/index.mjs", "en/index.html"],
+  ["en/pvm.mjs", "en/pvm/index.html"],
+  ["en/lina.mjs", "en/lina/index.html"],
+  ["en/about.mjs", "en/about.html"],
+  ["en/contact.mjs", "en/contact.html"],
+  ["en/request.mjs", "en/request.html"],
+  ["en/privacy.mjs", "en/privacy.html"],
+  ["en/industries.mjs", "en/industries.html"],
+  ["en/security.mjs", "en/security.html"],
+  ["en/resources.mjs", "en/resources.html"],
+  ["en/glossary.mjs", "en/glossary.html"],
+];
+
+/* The product pages used to sit at /pvm.html and /lina.html. Each product now
+ * has its own section, so those two addresses keep working as redirects: the
+ * built-in links people may have saved, shared or printed still land on the
+ * right product, and search engines are pointed at the new address. */
+const redirects = [
+  ["pvm.html", "pvm/", "ar", "PVM"],
+  ["lina.html", "lina/", "ar", "Lina"],
+  ["en/pvm.html", "pvm/", "en", "PVM"],
+  ["en/lina.html", "lina/", "en", "Lina"],
 ];
 
 function put(path, content) {
@@ -42,12 +54,59 @@ function put(path, content) {
 
 rmSync(OUT, { recursive: true, force: true });
 
-for (const [mod, dir] of pages) {
+for (const [mod, out] of pages) {
   const m = await import(join(ROOT, "pages", mod));
-  const html = m.default();
-  const file = mod.split("/")[1].replace(".mjs", ".html");
-  put(join(OUT, dir, file), html);
-  console.log("built", join(dir, file));
+  put(join(OUT, out), m.default());
+  console.log("built", out);
+}
+
+/* ---------- redirects from the old product addresses ---------- */
+const THEME_SCRIPT = `<script>(function(){try{var s=localStorage.getItem("bsvi-theme");var m=window.matchMedia("(prefers-color-scheme: dark)");var t=s||(m.matches?"dark":"light");document.documentElement.setAttribute("data-theme",t);}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>`;
+
+for (const [from, to, lang, name] of redirects) {
+  const dir = lang === "ar" ? "" : "en/";
+  const canonical = `${SITE}/${dir}${to}`;
+  const altAr = `${SITE}/${to}`;
+  const altEn = `${SITE}/en/${to}`;
+  const title = lang === "ar" ? `${name} — صفحة اتغيرت | BSVI Technology` : `${name} — this page moved | BSVI Technology`;
+  const desc = lang === "ar"
+    ? `${name} بقى ليه قسم مستقل على موقع BSVI Technology.`
+    : `${name} now has its own section on the BSVI Technology site.`;
+  const say = lang === "ar"
+    ? `قسم ${name} بقى على عنوان جديد. لو الصفحة ما فتحتش لوحدها، دوس على اللينك.`
+    : `The ${name} section is at a new address. If the page does not open by itself, follow the link.`;
+  const back = lang === "ar" ? "الرئيسية" : "Home";
+  put(join(OUT, from), `<!DOCTYPE html>
+<html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${desc}">
+<meta name="robots" content="noindex,follow">
+<meta http-equiv="refresh" content="0; url=${to}">
+${THEME_SCRIPT}
+<link rel="canonical" href="${canonical}">
+<link rel="alternate" hreflang="ar" href="${altAr}">
+<link rel="alternate" hreflang="en" href="${altEn}">
+<link rel="icon" href="${lang === "ar" ? "" : "../"}assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BSVI Technology">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${desc}">
+<meta property="og:url" content="${canonical}">
+<meta property="og:image" content="${SITE}/assets/img/og-cover.png">
+<script>location.replace("${to}" + location.hash);</script>
+</head>
+<body>
+<main id="main" style="font-family:system-ui,sans-serif;max-width:34rem;margin:18vh auto;padding:0 1.2rem;line-height:1.7">
+<h1 style="font-size:1.3rem">${say}</h1>
+<p><a href="${to}">${name}</a> · <a href="index.html">${back}</a></p>
+</main>
+</body>
+</html>
+`);
+  console.log("built", from, "→", to);
 }
 
 /* ---------- 404 ---------- */
@@ -60,8 +119,8 @@ const body404 = `
     <p class="lede" style="margin:8px auto 0;font-size:.95rem">This page does not exist. <a href="${BASE_PATH}/en/index.html" style="color:var(--accent)">English site</a></p>
     <div class="btn-row" style="justify-content:center;margin-top:26px">
       <a class="btn btn-solid" href="${BASE_PATH}/index.html">الرئيسية ${arrow}</a>
-      <a class="btn btn-line" href="${BASE_PATH}/pvm.html">PVM ${arrow}</a>
-      <a class="btn btn-line" href="${BASE_PATH}/lina.html">Lina ${arrow}</a>
+      <a class="btn btn-line" href="${BASE_PATH}/pvm/">قسم PVM ${arrow}</a>
+      <a class="btn btn-line" href="${BASE_PATH}/lina/">قسم Lina ${arrow}</a>
     </div>
   </div>
 </section>`;
@@ -75,23 +134,24 @@ put(join(OUT, "404.html"), page({
 /* ---------- robots + sitemap ---------- */
 put(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
-const urls = pages
-  .map(([mod, dir]) => `${dir}${mod.split("/")[1].replace(".mjs", ".html")}`)
-  .map((f) => `${SITE}/${f}`);
+/* A page written as a directory gets its directory address in the sitemap. */
+const urlFor = (out) => `${SITE}/${out.replace(/index\.html$/, "")}`;
+const arTwin = (out) => (out.startsWith("en/") ? out.slice(3) : out);
+const enTwin = (out) => (out.startsWith("en/") ? out : `en/${out}`);
 const today = new Date().toISOString().slice(0, 10);
 put(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${urls.map((u) => {
-  const ar = u.includes("/en/") ? u.replace("/en/", "/") : u;
-  const en = u.includes("/en/") ? u : u.replace(`${SITE}/`, `${SITE}/en/`);
-  return `  <url><loc>${u}</loc><lastmod>${today}</lastmod><xhtml:link rel="alternate" hreflang="ar" href="${ar}"/><xhtml:link rel="alternate" hreflang="en" href="${en}"/></url>`;
+${pages.map(([, out]) => {
+  return `  <url><loc>${urlFor(out)}</loc><lastmod>${today}</lastmod><xhtml:link rel="alternate" hreflang="ar" href="${urlFor(arTwin(out))}"/><xhtml:link rel="alternate" hreflang="en" href="${urlFor(enTwin(out))}"/></url>`;
 }).join("\n")}
 </urlset>
 `);
 
-/* ---------- stylesheet: part 1 + part 2, then static assets ---------- */
+/* ---------- stylesheet: part 1 + part 2 + product sections, then static assets ---------- */
 put(join(OUT, "assets/style.css"),
-  readFileSync(join(ROOT, "src/style.1.css"), "utf8") + "\n" + readFileSync(join(ROOT, "src/style.2.css"), "utf8"));
+  readFileSync(join(ROOT, "src/style.1.css"), "utf8") + "\n" +
+  readFileSync(join(ROOT, "src/style.2.css"), "utf8") + "\n" +
+  readFileSync(join(ROOT, "src/style.3.css"), "utf8"));
 put(join(OUT, "assets/app.js"), readFileSync(join(ROOT, "src/app.js"), "utf8"));
 put(join(OUT, "assets/contact.js"), readFileSync(join(ROOT, "assets/contact.js"), "utf8"));
 

@@ -65,14 +65,14 @@ const body = `
         <div class="card-top"><span class="dual-logo"><img class="logo-main" src="assets/brand/pvm-logo.svg" alt="PVM — Business Intelligence" width="290" height="40"><img class="logo-ink" src="assets/brand/pvm-logo-ink.svg" alt="" aria-hidden="true" width="290" height="40"></span></div>
         <h3>ذكاء أعمال للمؤسسات متعددة الفروع</h3>
         <p>مؤشرات محكومة، مراجعة واعتماد، صحة فرع، إنذار مبكر، خطط عمل، وتقارير PDF عربية. بيئة تجريبية كاملة بـ18 فرعًا مفتوحة للعرض.</p>
-        <div class="card-foot"><a class="link-arrow" href="pvm.html">صفحة PVM ${arrow}</a></div>
+        <div class="card-foot"><a class="link-arrow" href="pvm/">صفحة PVM ${arrow}</a></div>
       </article>
       <article class="card reveal">
         <span class="card-accent card-accent--lina"></span>
         <div class="card-top"><span class="dual-logo"><img class="logo-main" src="assets/brand/lina-logo.svg" alt="Lina — Wedding List" width="240" height="40"><img class="logo-ink" src="assets/brand/lina-logo-ink.svg" alt="" aria-hidden="true" width="240" height="40"></span></div>
         <h3>قايمة تجهيز الجواز للأفراد</h3>
         <p>بنود، ميزانية، ذهب، ضمانات، ومسؤول لكل بند، وقايمة منقولات PDF. مجاني، بدون إعلانات، ويشتغل أوفلاين على الموبايل.</p>
-        <div class="card-foot"><a class="link-arrow" href="lina.html">صفحة Lina ${arrow}</a></div>
+        <div class="card-foot"><a class="link-arrow" href="lina/">صفحة Lina ${arrow}</a></div>
       </article>
     </div>
   </div>

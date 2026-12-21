@@ -65,14 +65,14 @@ const body = `
         <div class="card-top"><span class="dual-logo"><img class="logo-main" src="../assets/brand/pvm-logo.svg" alt="PVM — Business Intelligence" width="290" height="40"><img class="logo-ink" src="../assets/brand/pvm-logo-ink.svg" alt="" aria-hidden="true" width="290" height="40"></span></div>
         <h3>Business intelligence for multi-branch organisations</h3>
         <p>Governed indicators, review and approval, branch health, early warning, action plans and Arabic PDF reports. A full demo environment with 18 branches is open to view.</p>
-        <div class="card-foot"><a class="link-arrow" href="pvm.html">The PVM page ${arrow}</a></div>
+        <div class="card-foot"><a class="link-arrow" href="pvm/">The PVM page ${arrow}</a></div>
       </article>
       <article class="card reveal">
         <span class="card-accent card-accent--lina"></span>
         <div class="card-top"><span class="dual-logo"><img class="logo-main" src="../assets/brand/lina-logo.svg" alt="Lina — Wedding List" width="240" height="40"><img class="logo-ink" src="../assets/brand/lina-logo-ink.svg" alt="" aria-hidden="true" width="240" height="40"></span></div>
         <h3>A wedding preparation list for people</h3>
         <p>Items, budget, gold, warranties and an owner for each item, plus a contents-list PDF. Free, no ads, and it works offline on a phone.</p>
-        <div class="card-foot"><a class="link-arrow" href="lina.html">The Lina page ${arrow}</a></div>
+        <div class="card-foot"><a class="link-arrow" href="lina/">The Lina page ${arrow}</a></div>
       </article>
     </div>
   </div>

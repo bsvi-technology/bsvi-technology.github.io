@@ -11,7 +11,8 @@ manual upload step and no separate host account.
   from the repository root. No dependencies beyond Node 18.
 - `gen/smoke.mjs` — link, metadata, indexability and accessibility smoke test over
   the built output. Run `node gen/smoke.mjs` after every build; it exits non-zero on
-  a failure. On the current build: 15 pages, 582 checks, 0 failures.
+  a failure. On the current build: 27 pages, 1132 checks, 0 failures.
+- `gen/product.mjs` — the shell for the two product sections (`/pvm/`, `/lina/` and their English twins), which carry their own header, footer and navigation.
 - `gen/shell.mjs` — holds the published address (`SITE_ORIGIN` and `BASE_PATH`).
   Canonicals, `og:url`, `og:image`, the sitemap, robots and the 404 links all come
   from it; change the address there and nowhere else.

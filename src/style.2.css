@@ -187,6 +187,8 @@
 .faq summary::after{content:"";flex:none;width:9px;height:9px;border-inline-end:1.8px solid var(--muted);border-bottom:1.8px solid var(--muted);
   transform:rotate(45deg);transition:transform .22s var(--ease);margin-inline-end:4px}
 .faq details[open] summary::after{transform:rotate(-135deg);border-color:var(--accent)}
+[dir="rtl"] .faq summary::after{transform:rotate(-45deg)}
+[dir="rtl"] .faq details[open] summary::after{transform:rotate(135deg)}
 .faq .a{padding-bottom:22px;font-size:.99rem;line-height:1.9;color:var(--muted);max-width:72ch}
 
 /* ---------- footer ---------- */
