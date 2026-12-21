@@ -33,6 +33,7 @@ const T = {
     footLinaSite: "موقع Lina",
     footAbout: "عن الشركة والمنهج",
     footContact: "تواصل معنا",
+    footPrivacy: "سياسة الخصوصية",
     footMailNote: "الاستفسارات والعروض",
     rights: "جميع الحقوق محفوظة.",
     credit: "تصميم وتطوير: BSVI Technology",
@@ -53,6 +54,7 @@ const T = {
     footLinaSite: "Lina site",
     footAbout: "About and method",
     footContact: "Contact us",
+    footPrivacy: "Privacy policy",
     footMailNote: "Enquiries and quotes",
     rights: "All rights reserved.",
     credit: "Designed and built by BSVI Technology",
@@ -133,6 +135,7 @@ export function page({ lang = "ar", file, title, desc, navKey, body, ogType = "w
         <a href="about.html">${t.footAbout}</a>
         <a href="contact.html">${t.footContact}</a>
         <a href="request.html">${lang === "ar" ? "طلب عرض للمؤسسة" : "Request a demo"}</a>
+        <a href="privacy.html">${t.footPrivacy}</a>
       </div>
       <div class="foot-col">
         <h4>${lang === "ar" ? "البريد" : "Email"}</h4>

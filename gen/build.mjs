@@ -17,12 +17,14 @@ const pages = [
   ["ar/about.mjs", ""],
   ["ar/contact.mjs", ""],
   ["ar/request.mjs", ""],
+  ["ar/privacy.mjs", ""],
   ["en/index.mjs", "en/"],
   ["en/pvm.mjs", "en/"],
   ["en/lina.mjs", "en/"],
   ["en/about.mjs", "en/"],
   ["en/contact.mjs", "en/"],
   ["en/request.mjs", "en/"],
+  ["en/privacy.mjs", "en/"],
 ];
 
 function put(path, content) {
@@ -65,8 +67,9 @@ put(join(OUT, "404.html"), page({
 /* ---------- robots + sitemap ---------- */
 put(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: https://bsvi-technology.surge.sh/sitemap.xml\n`);
 
-const urls = ["index.html", "pvm.html", "lina.html", "about.html", "contact.html", "request.html"]
-  .flatMap((f) => [`https://bsvi-technology.surge.sh/${f}`, `https://bsvi-technology.surge.sh/en/${f}`]);
+const urls = pages
+  .map(([mod, dir]) => `${dir}${mod.split("/")[1].replace(".mjs", ".html")}`)
+  .map((f) => `https://bsvi-technology.surge.sh/${f}`);
 const today = new Date().toISOString().slice(0, 10);
 put(join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
