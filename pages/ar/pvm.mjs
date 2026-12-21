@@ -180,6 +180,6 @@ export default function () {
     title: "PVM — ذكاء أعمال متعدد الفروع | BSVI Technology",
     desc: "PVM منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد بمستويين، صحة الفرع، إنذار مبكر، وتقارير PDF عربية.",
     body,
-    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bassem-moustafa-eg.github.io/bsvi-demo/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد، صحة الفرع، وإنذار مبكر.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bassem-moustafa-eg.github.io/bsvi-site/"}}</script>`,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bassem-moustafa-eg.github.io/bsvi-demo/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["ar","en"],"description":"منصة ذكاء أعمال للمؤسسات متعددة الفروع: مؤشرات بتعريف واحد، مراجعة واعتماد، صحة الفرع، وإنذار مبكر.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
   });
 }

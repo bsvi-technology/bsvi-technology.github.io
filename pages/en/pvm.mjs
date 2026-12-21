@@ -180,6 +180,6 @@ export default function () {
     title: "PVM — multi-branch business intelligence | BSVI Technology",
     desc: "PVM is business intelligence for multi-branch organisations: one definition per indicator, two-level review and approval, branch health, early warning and Arabic reports.",
     body,
-    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bassem-moustafa-eg.github.io/bsvi-demo/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["en","ar"],"description":"Business intelligence for multi-branch organisations: one definition per metric, review and approval, branch health and early warning.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bassem-moustafa-eg.github.io/bsvi-site/"}}</script>`,
+    jsonld: `<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PVM","url":"https://bassem-moustafa-eg.github.io/bsvi-demo/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["en","ar"],"description":"Business intelligence for multi-branch organisations: one definition per metric, review and approval, branch health and early warning.","publisher":{"@type":"Organization","name":"BSVI Technology","url":"https://bsvi-technology.github.io/"}}</script>`,
   });
 }

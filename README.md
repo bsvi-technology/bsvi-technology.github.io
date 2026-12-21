@@ -1,12 +1,12 @@
 # BSVI Technology — site source
 
-Source for https://bassem-moustafa-eg.github.io/bsvi-site/ , the bilingual company site (Arabic at the root, English under `/en/`).
+Source for https://bsvi-technology.github.io/ , the bilingual company site (Arabic at the root, English under `/en/`).
 This is the authored source and the build recipe. It contains no credentials, no tokens and no vault material.
 
 ## Publishing
 
-GitHub Pages serves this repository at `https://bassem-moustafa-eg.github.io/bsvi-site/`,
-under a subpath rather than at a domain root. `gen/shell.mjs` holds that address in
+GitHub Pages serves this repository at `https://bsvi-technology.github.io/`,
+at the organisation root. `gen/shell.mjs` holds that address in
 one place, `SITE_ORIGIN` plus `BASE_PATH`; every absolute URL the build writes
 (canonical, hreflang, `og:image`, sitemap, robots, the 404 links) comes from it, so
 moving the site again is a change there and nowhere else.

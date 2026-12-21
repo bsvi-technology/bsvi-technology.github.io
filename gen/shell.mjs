@@ -3,8 +3,8 @@
  * subpath, so the origin and that subpath are kept apart: every absolute URL the
  * build writes (canonical, hreflang, og:image, sitemap, robots, the 404 links)
  * comes from SITE, and none of them may name the host the site left. */
-export const SITE_ORIGIN = "https://bassem-moustafa-eg.github.io";
-export const BASE_PATH = "/bsvi-site";
+export const SITE_ORIGIN = "https://bsvi-technology.github.io";
+export const BASE_PATH = "";
 export const SITE = SITE_ORIGIN + BASE_PATH;
 
 const NAV = {
