@@ -69,10 +69,10 @@ const body = `
       <p class="lede">Screenshots from the app itself: the list, the budget, the possession list and the merchant directory.</p>
     </div>
     <div class="pshots">
-      <div class="shot reveal">${frame({ src: `${A}assets/img/lina-app-home.png`, alt: "Home inside the app: budget and items by section", url: "lina-qaema · home", w: 1600, h: 813, caption: `<b>Home</b><span>The budget and what is left of it, the list total, and your items by section.</span>` })}</div>
-      <div class="shot reveal">${frame({ src: `${A}assets/img/lina-app-doc.png`, alt: "The possession list: readiness check and the save and download buttons", url: "lina-qaema · possession list", w: 1600, h: 813, caption: `<b>Possession list</b><span>The readiness check, and under it the save, print and PDF buttons.</span>` })}</div>
-      <div class="shot reveal">${frame({ src: `${A}assets/img/lina-app-market.png`, alt: "Merchants and shops: a directory ordered by governorate and distance", url: "lina-qaema · merchants", w: 1600, h: 813, caption: `<b>Merchants</b><span>A directory ordered by governorate and distance: movers, furniture and home appliances.</span>` })}</div>
-      <div class="shot reveal">${frame({ src: `${A}assets/img/lina-app-journey.png`, alt: "Our journey: the steps after the wedding", url: "lina-qaema · our journey", w: 1600, h: 813, caption: `<b>Our journey</b><span>The steps after the wedding: taking the home, changing address, insurance and the medical file.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-home.png`, alt: "Home inside the app: budget and items by section", url: "lina-qaema · home", w: 1600, h: 813, caption: `<b>Home</b><span>The budget and what is left of it, the list total, and your items by section.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-doc.png`, alt: "The possession list: readiness check and the save and download buttons", url: "lina-qaema · possession list", w: 1600, h: 813, caption: `<b>Possession list</b><span>The readiness check, and under it the save, print and PDF buttons.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-market.png`, alt: "Merchants and shops: a directory ordered by governorate and distance", url: "lina-qaema · merchants", w: 1600, h: 813, caption: `<b>Merchants</b><span>A directory ordered by governorate and distance: movers, furniture and home appliances.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-journey.png`, alt: "Our journey: the steps after the wedding", url: "lina-qaema · our journey", w: 1600, h: 813, caption: `<b>Our journey</b><span>The steps after the wedding: taking the home, changing address, insurance and the medical file.</span>` })}</div>
     </div>
   </div>
 </section>

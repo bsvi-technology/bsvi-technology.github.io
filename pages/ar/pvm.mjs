@@ -91,11 +91,11 @@ const body = `
       <p class="lede">لقطات من نفس حساب العرض اللي تحت، على مؤسسة «الواحة للتجارة» التجريبية: 18 فرعًا، وكل البيانات افتراضية.</p>
     </div>
     <div class="pshots">
-      <div class="shot reveal">${frame({ src: `${A}assets/img/pvm-overview.png`, alt: "لوحة المؤسسة: صحة الفروع وأهم خمس ملاحظات والمؤشر المركب", url: "bsvi-demo · لوحة المؤسسة", caption: `<b>لوحة المؤسسة</b><span>صحة الفروع، وأهم خمس ملاحظات محتاجة قرار، والمؤشر المركب، في شاشة واحدة.</span>` })}</div>
-      <div class="shot reveal">${frame({ src: `${A}assets/img/pvm-branch-health.png`, alt: "صحة الفروع: مقارنة بين فروع مختلفة الحجم", url: "bsvi-demo · صحة الفروع", caption: `<b>صحة الفروع</b><span>مقارنة عادلة بين فروع مختلفة الحجم: درجة الصحة ونسبة التحصيل والمتعثر أكثر من 30 يوم.</span>` })}</div>
-      <div class="shot reveal">${frame({ src: `${A}assets/img/pvm-early-warning.png`, alt: "الإنذار المبكر: تنبيهات مرتبة بالمحافظة", url: "bsvi-demo · الإنذار المبكر", caption: `<b>الإنذار المبكر</b><span>تنبيهات مرتبة بالمحافظة، كل تنبيه بالسبب والخطوة المقترحة.</span>` })}</div>
-      <div class="shot reveal">${frame({ src: `${A}assets/img/pvm-manager-brief.png`, alt: "موجز المدير: ملخص جاهز للاجتماع", url: "bsvi-demo · موجز المدير", caption: `<b>موجز المدير</b><span>ملخص جاهز للاجتماع، وكل رقم فيه بحسابه ومسؤوله.</span>` })}</div>
-      <div class="shot wide reveal">${frame({ src: `${A}assets/img/pvm-close.png`, alt: "الإقفال الشهري: الإيراد والتسويات وسجل التعديل", url: "bsvi-demo · الإقفال الشهري", caption: `<b>الإقفال الشهري</b><span>الإيراد والتسويات وسجل التعديل وفارق الإقفال، في شاشة واحدة مقفولة بالتاريخ.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-overview.png`, alt: "لوحة المؤسسة: صحة الفروع وأهم خمس ملاحظات والمؤشر المركب", url: "bsvi-demo · لوحة المؤسسة", caption: `<b>لوحة المؤسسة</b><span>صحة الفروع، وأهم خمس ملاحظات محتاجة قرار، والمؤشر المركب، في شاشة واحدة.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-branch-health.png`, alt: "صحة الفروع: مقارنة بين فروع مختلفة الحجم", url: "bsvi-demo · صحة الفروع", caption: `<b>صحة الفروع</b><span>مقارنة عادلة بين فروع مختلفة الحجم: درجة الصحة ونسبة التحصيل والمتعثر أكثر من 30 يوم.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-early-warning.png`, alt: "الإنذار المبكر: تنبيهات مرتبة بالمحافظة", url: "bsvi-demo · الإنذار المبكر", caption: `<b>الإنذار المبكر</b><span>تنبيهات مرتبة بالمحافظة، كل تنبيه بالسبب والخطوة المقترحة.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/pvm-manager-brief.png`, alt: "موجز المدير: ملخص جاهز للاجتماع", url: "bsvi-demo · موجز المدير", caption: `<b>موجز المدير</b><span>ملخص جاهز للاجتماع، وكل رقم فيه بحسابه ومسؤوله.</span>` })}</div>
+      <div class="shot wide reveal">${frame({ eager: true, src: `${A}assets/img/pvm-close.png`, alt: "الإقفال الشهري: الإيراد والتسويات وسجل التعديل", url: "bsvi-demo · الإقفال الشهري", caption: `<b>الإقفال الشهري</b><span>الإيراد والتسويات وسجل التعديل وفارق الإقفال، في شاشة واحدة مقفولة بالتاريخ.</span>` })}</div>
     </div>
   </div>
 </section>

@@ -69,10 +69,10 @@ const body = `
       <p class="lede">لقطات من التطبيق نفسه: القايمة، الميزانية، قايمة المنقولات، ودليل التجار.</p>
     </div>
     <div class="pshots">
-      <div class="shot reveal">${frame({ src: `${A}assets/img/lina-app-home.png`, alt: "الرئيسية داخل التطبيق: الميزانية والبنود مقسومة على الأقسام", url: "lina-qaema · الرئيسية", w: 1600, h: 813, caption: `<b>الرئيسية</b><span>الميزانية و«فاضل منها»، إجمالي القايمة، وبنودك مقسومة على الأقسام.</span>` })}</div>
-      <div class="shot reveal">${frame({ src: `${A}assets/img/lina-app-doc.png`, alt: "قائمة المنقولات: فحص الجاهزية وأزرار الحفظ والتحميل", url: "lina-qaema · قائمة المنقولات", w: 1600, h: 813, caption: `<b>قائمة المنقولات</b><span>فحص جاهزية الورقة، وتحته أزرار الحفظ والطبع وتحميل PDF.</span>` })}</div>
-      <div class="shot reveal">${frame({ src: `${A}assets/img/lina-app-market.png`, alt: "تجار ومحلات: دليل مرتب بالمحافظة والمسافة", url: "lina-qaema · تجار ومحلات", w: 1600, h: 813, caption: `<b>تجار ومحلات</b><span>دليل مرتب بالمحافظة والمسافة: نقل عفش، أثاث، وأجهزة منزلية.</span>` })}</div>
-      <div class="shot reveal">${frame({ src: `${A}assets/img/lina-app-journey.png`, alt: "رحلتنا: خطوات ما بعد الجواز", url: "lina-qaema · رحلتنا", w: 1600, h: 813, caption: `<b>رحلتنا</b><span>خطوات ما بعد الجواز: استلام المسكن، تغيير العنوان، التأمين، والملف الطبي.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-home.png`, alt: "الرئيسية داخل التطبيق: الميزانية والبنود مقسومة على الأقسام", url: "lina-qaema · الرئيسية", w: 1600, h: 813, caption: `<b>الرئيسية</b><span>الميزانية و«فاضل منها»، إجمالي القايمة، وبنودك مقسومة على الأقسام.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-doc.png`, alt: "قائمة المنقولات: فحص الجاهزية وأزرار الحفظ والتحميل", url: "lina-qaema · قائمة المنقولات", w: 1600, h: 813, caption: `<b>قائمة المنقولات</b><span>فحص جاهزية الورقة، وتحته أزرار الحفظ والطبع وتحميل PDF.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-market.png`, alt: "تجار ومحلات: دليل مرتب بالمحافظة والمسافة", url: "lina-qaema · تجار ومحلات", w: 1600, h: 813, caption: `<b>تجار ومحلات</b><span>دليل مرتب بالمحافظة والمسافة: نقل عفش، أثاث، وأجهزة منزلية.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-journey.png`, alt: "رحلتنا: خطوات ما بعد الجواز", url: "lina-qaema · رحلتنا", w: 1600, h: 813, caption: `<b>رحلتنا</b><span>خطوات ما بعد الجواز: استلام المسكن، تغيير العنوان، التأمين، والملف الطبي.</span>` })}</div>
     </div>
   </div>
 </section>
