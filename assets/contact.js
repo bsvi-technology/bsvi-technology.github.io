@@ -4,12 +4,13 @@
   var L=(f.getAttribute('data-lang')||'ar')==='en';
   var KIND=f.getAttribute('data-kind')||'contact';
   var T={
-    ar:{name:'اكتب اسمك (حرفين على الأقل).',email:'اكتب إيميل صحيح.',contact:'اكتب إيميل صحيح أو رقم موبايل صحيح.',company:'اكتب اسم الشركة.',msg:'اكتب رسالة من ١٠ حروف على الأقل.',sending:'بنبعت…',net:'مفيش اتصال بالسيرفر. اتأكد من الإنترنت وجرّب تاني، أو اكتبلنا على technologybsvi@gmail.com.',rejected:'السيرفر رفض الرسالة (كود {code}). جرّب تاني، أو اكتبلنا على technologybsvi@gmail.com.'},
-    en:{name:'Please write your name (at least 2 characters).',email:'Please write a valid email address.',contact:'Please write a valid email address or phone number.',company:'Please write the company name.',msg:'Please write a message of at least 10 characters.',sending:'Sending…',net:'No connection to the server. Check your internet and try again, or email us at technologybsvi@gmail.com.',rejected:'The server rejected the message (code {code}). Please try again, or email us at technologybsvi@gmail.com.'}
+    ar:{name:'اكتب اسمك (حرفين على الأقل).',email:'اكتب إيميل صحيح.',contact:'اكتب إيميل صحيح أو رقم موبايل صحيح.',company:'اكتب اسم الشركة.',msg:'اكتب رسالة من ١٠ حروف على الأقل.',consent:'لازم توافق على سياسة الخصوصية قبل الإرسال.',sending:'بنبعت…',net:'مفيش اتصال بالسيرفر. اتأكد من الإنترنت وجرّب تاني، أو اكتبلنا على technologybsvi@gmail.com.',rejected:'السيرفر رفض الرسالة (كود {code}). جرّب تاني، أو اكتبلنا على technologybsvi@gmail.com.'},
+    en:{name:'Please write your name (at least 2 characters).',email:'Please write a valid email address.',contact:'Please write a valid email address or phone number.',company:'Please write the company name.',msg:'Please write a message of at least 10 characters.',consent:'Please agree to the privacy policy before sending.',sending:'Sending…',net:'No connection to the server. Check your internet and try again, or email us at technologybsvi@gmail.com.',rejected:'The server rejected the message (code {code}). Please try again, or email us at technologybsvi@gmail.com.'}
   }[L?'en':'ar'];
   var ENDPOINT="https://avscreodkuvxhujsynmr.supabase.co/rest/v1/contact_messages";
   var APIKEY="sb_publishable_sQX40u4OcPvBwTkOqsFeuQ_E5Y14SeZ";
   var btn=document.getElementById('sendBtn');
+  var consentEl=f.elements.consent;
   var ok=document.getElementById('okBox'), err=document.getElementById('errBox');
   var isEmail=function(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); };
   var isPhone=function(v){ var d=v.replace(/[^0-9]/g,''); return d.length>=7 && d.length<=15 && /^[+0-9()\-\s]+$/.test(v); };
@@ -31,6 +32,7 @@
     else if(!contactEl && emailEl && !isEmail(contact)) problem=T.email;
     else if(hasCompany && company.length<2) problem=T.company;
     else if(msg.length<10) problem=T.msg;
+    else if(consentEl && !consentEl.checked) problem=T.consent;
     if(problem){ show(err, problem); return; }
     var old=btn.textContent;
     btn.disabled=true; btn.textContent=T.sending;
