@@ -275,3 +275,20 @@ html[data-theme="light"] .dual-logo .logo-main{display:none}
   .phero-lockup img{height:28px}
   .frame-bar{height:30px}
 }
+
+/* ---------- legal prose (privacy page) ---------- */
+.prose h2{font-size:1.16rem;margin:30px 0 10px;letter-spacing:0}
+.prose h2:first-child{margin-top:0}
+.prose p,.prose li{font-size:.97rem;line-height:1.9;color:var(--muted)}
+.prose p{margin-bottom:10px}
+.prose ul{margin:6px 0 14px;padding-inline-start:22px}
+.prose li{margin-bottom:6px}
+.prose a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.prose a:hover{color:var(--accent-hover)}
+
+/* ---------- consent row (forms) ---------- */
+.consent{display:flex;gap:10px;align-items:flex-start;margin:4px 0 16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg-2)}
+.consent input{flex:none;width:18px;height:18px;margin-top:2px;accent-color:var(--accent)}
+.consent label{font-size:.9rem;line-height:1.7;color:var(--muted);cursor:pointer}
+.consent a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.consent input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
