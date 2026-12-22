@@ -32,7 +32,7 @@ const body = `
       </div>
       <div class="phero2-fig reveal">
         <div class="phone">
-          <img src="${A}assets/img/lina-mobile.png" alt="The Lina app on a phone screen" width="390" height="844" loading="eager" decoding="async">
+          <img src="${A}assets/img/lina-entry-en.png" alt="The Lina app on a phone screen" width="390" height="844" loading="eager" decoding="async">
         </div>
       </div>
     </div>
@@ -67,10 +67,10 @@ const body = `
       <p class="lede">Screenshots from the app itself, nothing staged: the start screen, the list, adding an item, and the contents list.</p>
     </div>
     <div class="pshots">
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-entry-en.png`, alt: "Start screen: the couple artwork and the bride or groom choice", url: "Lina · Start", w: 824, h: 1612, caption: `<b>Start</b><span>Pick bride or groom and the app opens in your colours, with no forced sign-up.</span>` })}</div>
       <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-list-en.png`, alt: "The list: total, available to buy, and the add-item button", url: "Lina · My list", w: 824, h: 1612, caption: `<b>My list</b><span>The list total, what is available to buy, and an add-item button you can see without scrolling.</span>` })}</div>
       <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-form-en.png`, alt: "Add item: name, section, brand, price and bought state", url: "Lina · Add item", w: 824, h: 1612, caption: `<b>Add item</b><span>The name is the only required field. Brand, price and gold are optional, and “Bought?” decides whether the price comes off the budget.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-pdf-en.png`, alt: "The contents list as a PDF built from your items", url: "Lina · The contents list", w: 900, h: 1214, caption: `<b>The contents list</b><span>A PDF built from your real items, in the usual order, with totals that match the app.</span>` })}</div>
+            <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-settings-en.png`, alt: "Settings: account data, budget and wedding date, and the list actions", url: "Lina · settings", w: 824, h: 1612, caption: `<b>Settings</b><span>The budget and wedding date as account data, and the list actions underneath: deposit record, download PDF, send the list.</span>` })}</div>
+<div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-pdf-en.png`, alt: "The contents list as a PDF built from your items", url: "Lina · The contents list", w: 900, h: 1214, caption: `<b>The contents list</b><span>A PDF built from your real items, in the usual order, with totals that match the app.</span>` })}</div>
     </div>
   </div>
 </section>

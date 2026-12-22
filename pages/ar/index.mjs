@@ -25,7 +25,7 @@ const body = `
         caption: `<b>PVM</b><span>لوحة المؤسسة في البيئة التجريبية — 18 فرعًا، وكل البيانات افتراضية.</span>`,
       })}
       <figure class="hero-phone">
-        <img src="assets/img/lina-mobile.png" alt="تطبيق Lina على الموبايل: الميزانية والبنود" width="420" height="860" loading="lazy" decoding="async">
+        <img src="assets/img/lina-entry-ar.png" alt="تطبيق Lina على الموبايل: الميزانية والبنود" width="420" height="860" loading="lazy" decoding="async">
       </figure>
     </div>
   </div>
@@ -92,7 +92,7 @@ const body = `
       </div>
       <div class="split-media">
         ${frame({
-          src: "assets/img/lina-app-home.png",
+          src: "assets/img/lina-shot-list-ar.png",
           alt: "الشاشة الرئيسية في تطبيق Lina: الميزانية وإجمالي القايمة والبنود مقسومة على الأقسام",
           url: "lina · الرئيسية", eager: true,
         })}

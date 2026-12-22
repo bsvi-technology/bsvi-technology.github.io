@@ -32,7 +32,7 @@ const body = `
       </div>
       <div class="phero2-fig reveal">
         <div class="phone">
-          <img src="${A}assets/img/lina-mobile.png" alt="تطبيق Lina على شاشة موبايل" width="390" height="844" loading="eager" decoding="async">
+          <img src="${A}assets/img/lina-entry-ar.png" alt="تطبيق Lina على شاشة موبايل" width="390" height="844" loading="eager" decoding="async">
         </div>
       </div>
     </div>
@@ -67,10 +67,10 @@ const body = `
       <p class="lede">لقطات من التطبيق نفسه، من غير أي تعديل: البداية، القايمة، إضافة بند، وقايمة المنقولات.</p>
     </div>
     <div class="pshots">
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-entry-ar.png`, alt: "شاشة البداية: صورة العروسين واختيار عروسة أو عريس", url: "Lina · شاشة البداية", w: 824, h: 1612, caption: `<b>شاشة البداية</b><span>تختار عروسة أو عريس، والتطبيق يفتح بألوانك من غير تسجيل إجباري.</span>` })}</div>
       <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-list-ar.png`, alt: "قايمة التجهيز: الإجمالي والمتاح للشراء وزرار إضافة بند", url: "Lina · جهازي", w: 824, h: 1612, caption: `<b>جهازي</b><span>إجمالي القايمة، والمتاح للشراء، وزرار «إضافة بند» ظاهر من غير تمرير.</span>` })}</div>
       <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-form-ar.png`, alt: "إضافة بند: الاسم والقسم والماركة والسعر وحالة الشراء", url: "Lina · إضافة بند", w: 824, h: 1612, caption: `<b>إضافة بند</b><span>الاسم لوحده مطلوب. الماركة والسعر والدهب اختياريين، و«اتجبناه؟» هي اللي بتحدد السعر ينزل من الميزانية ولا لأ.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-pdf-ar.png`, alt: "قايمة المنقولات PDF من بنودك", url: "Lina · قايمة المنقولات", w: 900, h: 1214, caption: `<b>قايمة المنقولات</b><span>PDF من بنودك الحقيقية، بنفس ترتيب القايمة المعتاد، والمجاميع متطابقة مع اللي في التطبيق.</span>` })}</div>
+            <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-settings-ar.png`, alt: "الإعدادات: بيانات الحساب والميزانية وتاريخ الجواز وأدوات القايمة", url: "Lina · الإعدادات", w: 824, h: 1612, caption: `<b>الإعدادات</b><span>الميزانية وتاريخ الجواز كبيانات حساب، وتحتهم «أدوات القايمة»: سجل العربون، تحميل PDF، وابعت القايمة.</span>` })}</div>
+<div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-pdf-ar.png`, alt: "قايمة المنقولات PDF من بنودك", url: "Lina · قايمة المنقولات", w: 900, h: 1214, caption: `<b>قايمة المنقولات</b><span>PDF من بنودك الحقيقية، بنفس ترتيب القايمة المعتاد، والمجاميع متطابقة مع اللي في التطبيق.</span>` })}</div>
     </div>
   </div>
 </section>
