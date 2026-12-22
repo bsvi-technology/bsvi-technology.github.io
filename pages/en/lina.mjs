@@ -64,7 +64,7 @@ const body = `
     <div class="psec-head reveal">
       <p class="pnum">02 — From the app</p>
       <h2>What Lina looks like</h2>
-      <p class="lede">Screenshots from the app itself: the list, the budget, the possession list and the merchant directory.</p>
+      <p class="lede">Screenshots from the app itself, nothing staged: the start screen, the list, adding an item, and the contents list.</p>
     </div>
     <div class="pshots">
       <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-entry-en.png`, alt: "Start screen: the couple artwork and the bride or groom choice", url: "Lina · Start", w: 824, h: 1612, caption: `<b>Start</b><span>Pick bride or groom and the app opens in your colours, with no forced sign-up.</span>` })}</div>
