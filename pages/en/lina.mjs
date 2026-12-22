@@ -1,7 +1,7 @@
 import { arrow, frame } from "../../gen/shell.mjs";
 import { productPage } from "../../gen/product.mjs";
 
-const APP = "/lina/";
+const APP = "https://bsvi-technology.github.io/lina/";
 const A = "../../../";
 
 const NAV = [
@@ -54,8 +54,7 @@ const body = `
       <li><span class="n">05</span><div><h3>An owner for every item</h3><p>Each item belongs to the bride, the groom or both, with totals for each, so nobody has to guess.</p></div></li>
       <li><span class="n">06</span><div><h3>The list of possessions as a PDF</h3><p>A tidy document in the usual order of an Egyptian possession list, ready to review with a lawyer, to print, or to send on WhatsApp.</p></div></li>
       <li><span class="n">07</span><div><h3>A partner linked by code</h3><p>Link your partner's account with a code, both see the same list, and every change records who made it and when.</p></div></li>
-      <li><span class="n">08</span><div><h3>A merchant directory by city</h3><p>A section for merchants ordered by governorate and distance, so you look near you instead of asking in group chats.</p></div></li>
-      <li><span class="n">09</span><div><h3>Deposits and your journey</h3><p>A log for deposits and refund terms, and a journey section that gathers preparation and after-the-wedding steps in one order.</p></div></li>
+      <li><span class="n">08</span><div><h3>Deposits and your journey</h3><p>A log for deposits and refund terms, and a journey section that gathers preparation and after-the-wedding steps in one order.</p></div></li>
     </ol>
   </div>
 </section>
@@ -68,10 +67,10 @@ const body = `
       <p class="lede">Screenshots from the app itself: the list, the budget, the possession list and the merchant directory.</p>
     </div>
     <div class="pshots">
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-home.png`, alt: "Home inside the app: budget and items by section", url: "lina · home", w: 1600, h: 813, caption: `<b>Home</b><span>The budget and what is left of it, the list total, and your items by section.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-doc.png`, alt: "The possession list: readiness check and the save and download buttons", url: "lina · possession list", w: 1600, h: 813, caption: `<b>Possession list</b><span>The readiness check, and under it the save, print and PDF buttons.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-market.png`, alt: "Merchants and shops: a directory ordered by governorate and distance", url: "lina · merchants", w: 1600, h: 813, caption: `<b>Merchants</b><span>A directory ordered by governorate and distance: movers, furniture and home appliances.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-journey.png`, alt: "Our journey: the steps after the wedding", url: "lina · our journey", w: 1600, h: 813, caption: `<b>Our journey</b><span>The steps after the wedding: taking the home, changing address, insurance and the medical file.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-entry-en.png`, alt: "Start screen: the couple artwork and the bride or groom choice", url: "Lina · Start", w: 824, h: 1612, caption: `<b>Start</b><span>Pick bride or groom and the app opens in your colours, with no forced sign-up.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-list-en.png`, alt: "The list: total, available to buy, and the add-item button", url: "Lina · My list", w: 824, h: 1612, caption: `<b>My list</b><span>The list total, what is available to buy, and an add-item button you can see without scrolling.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-form-en.png`, alt: "Add item: name, section, brand, price and bought state", url: "Lina · Add item", w: 824, h: 1612, caption: `<b>Add item</b><span>The name is the only required field. Brand, price and gold are optional, and “Bought?” decides whether the price comes off the budget.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-pdf-en.png`, alt: "The contents list as a PDF built from your items", url: "Lina · The contents list", w: 900, h: 1214, caption: `<b>The contents list</b><span>A PDF built from your real items, in the usual order, with totals that match the app.</span>` })}</div>
     </div>
   </div>
 </section>
@@ -141,6 +140,21 @@ const body = `
     <div class="note reveal" style="margin-top:clamp(26px,4vw,44px)">
       <span class="dot"></span>
       <span><b>One important note:</b> the possession list the app produces is an organising draft between the two parties, to be reviewed, signed and notarised. Printing it alone does not make it an official document; if you need an official one, consult an Egyptian lawyer.</span>
+    </div>
+  </div>
+</section>
+
+<section class="psec psec--wash" id="merchants">
+  <div class="wrap">
+    <div class="psec-head reveal">
+      <p class="pnum">05 — Coming soon</p>
+      <h2>The merchant side is coming soon</h2>
+      <p class="lede">We are working on the merchant side: a shop for each merchant, products with photos and prices, and a directory by governorate. It is not open yet, and there is no merchant sign-up right now. We will announce it here when it is ready.</p>
+    </div>
+    <div class="grid g3">
+      <article class="card reveal"><div class="card-top"><span class="badge">Coming soon</span></div><h3>A shop for each merchant</h3><p>Shop details, section and offers on one page.</p></article>
+      <article class="card reveal"><div class="card-top"><span class="badge">Coming soon</span></div><h3>Products with photos and prices</h3><p>Every product with its photos and price, visible to brides and grooms.</p></article>
+      <article class="card reveal"><div class="card-top"><span class="badge">Coming soon</span></div><h3>A directory by governorate</h3><p>Find what is near you instead of asking in group chats.</p></article>
     </div>
   </div>
 </section>

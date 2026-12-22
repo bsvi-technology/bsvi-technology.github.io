@@ -1,7 +1,7 @@
 import { arrow, frame } from "../../gen/shell.mjs";
 import { productPage } from "../../gen/product.mjs";
 
-const APP = "/lina/";
+const APP = "https://bsvi-technology.github.io/lina/";
 const A = "../../";
 
 const NAV = [
@@ -54,8 +54,7 @@ const body = `
       <li><span class="n">05</span><div><h3>مسؤول لكل بند</h3><p>كل بند ليه مسؤول: العروسة، العريس، أو مشترك، مع تفصيل المجاميع لكل واحد عشان مفيش لخبطة.</p></div></li>
       <li><span class="n">06</span><div><h3>قايمة منقولات PDF</h3><p>ورقة مرتبة بنفس ترتيب قايمة المنقولات المعتاد، جاهزة للمراجعة مع المحامي، أو للطبع، أو للإرسال على واتساب.</p></div></li>
       <li><span class="n">07</span><div><h3>شريك مربوط بالكود</h3><p>تربط حساب شريكك بكود، وتشوفوا نفس القايمة، وكل تعديل مسجّل بمين عمله وإمتى.</p></div></li>
-      <li><span class="n">08</span><div><h3>سوق التجار حسب مدينتك</h3><p>قسم للتجار مرتب بالمحافظة والمسافة، عشان تدور على اللي قريب منك بدل ما تسأل في الجروبات.</p></div></li>
-      <li><span class="n">09</span><div><h3>عربون وسجل رحلتك</h3><p>سجل للعربون وشرط الاسترداد، وقسم «رحلتنا» بيجمع خطوات التجهيز وما بعد الجواز في ترتيب واحد.</p></div></li>
+      <li><span class="n">08</span><div><h3>عربون وسجل رحلتك</h3><p>سجل للعربون وشرط الاسترداد، وقسم «رحلتنا» بيجمع خطوات التجهيز وما بعد الجواز في ترتيب واحد.</p></div></li>
     </ol>
   </div>
 </section>
@@ -65,13 +64,13 @@ const body = `
     <div class="psec-head reveal">
       <p class="pnum">02 — من التطبيق</p>
       <h2>شكل Lina</h2>
-      <p class="lede">لقطات من التطبيق نفسه: القايمة، الميزانية، قايمة المنقولات، ودليل التجار.</p>
+      <p class="lede">لقطات من التطبيق نفسه، من غير أي تعديل: البداية، القايمة، إضافة بند، وقايمة المنقولات.</p>
     </div>
     <div class="pshots">
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-home.png`, alt: "الرئيسية داخل التطبيق: الميزانية والبنود مقسومة على الأقسام", url: "lina · الرئيسية", w: 1600, h: 813, caption: `<b>الرئيسية</b><span>الميزانية و«فاضل منها»، إجمالي القايمة، وبنودك مقسومة على الأقسام.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-doc.png`, alt: "قائمة المنقولات: فحص الجاهزية وأزرار الحفظ والتحميل", url: "lina · قائمة المنقولات", w: 1600, h: 813, caption: `<b>قائمة المنقولات</b><span>فحص جاهزية الورقة، وتحته أزرار الحفظ والطبع وتحميل PDF.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-market.png`, alt: "تجار ومحلات: دليل مرتب بالمحافظة والمسافة", url: "lina · تجار ومحلات", w: 1600, h: 813, caption: `<b>تجار ومحلات</b><span>دليل مرتب بالمحافظة والمسافة: نقل عفش، أثاث، وأجهزة منزلية.</span>` })}</div>
-      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-app-journey.png`, alt: "رحلتنا: خطوات ما بعد الجواز", url: "lina · رحلتنا", w: 1600, h: 813, caption: `<b>رحلتنا</b><span>خطوات ما بعد الجواز: استلام المسكن، تغيير العنوان، التأمين، والملف الطبي.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-entry-ar.png`, alt: "شاشة البداية: صورة العروسين واختيار عروسة أو عريس", url: "Lina · شاشة البداية", w: 824, h: 1612, caption: `<b>شاشة البداية</b><span>تختار عروسة أو عريس، والتطبيق يفتح بألوانك من غير تسجيل إجباري.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-list-ar.png`, alt: "قايمة التجهيز: الإجمالي والمتاح للشراء وزرار إضافة بند", url: "Lina · جهازي", w: 824, h: 1612, caption: `<b>جهازي</b><span>إجمالي القايمة، والمتاح للشراء، وزرار «إضافة بند» ظاهر من غير تمرير.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-form-ar.png`, alt: "إضافة بند: الاسم والقسم والماركة والسعر وحالة الشراء", url: "Lina · إضافة بند", w: 824, h: 1612, caption: `<b>إضافة بند</b><span>الاسم لوحده مطلوب. الماركة والسعر والدهب اختياريين، و«اتجبناه؟» هي اللي بتحدد السعر ينزل من الميزانية ولا لأ.</span>` })}</div>
+      <div class="shot reveal">${frame({ eager: true, src: `${A}assets/img/lina-shot-pdf-ar.png`, alt: "قايمة المنقولات PDF من بنودك", url: "Lina · قايمة المنقولات", w: 900, h: 1214, caption: `<b>قايمة المنقولات</b><span>PDF من بنودك الحقيقية، بنفس ترتيب القايمة المعتاد، والمجاميع متطابقة مع اللي في التطبيق.</span>` })}</div>
     </div>
   </div>
 </section>
@@ -141,6 +140,21 @@ const body = `
     <div class="note reveal" style="margin-top:clamp(26px,4vw,44px)">
       <span class="dot"></span>
       <span><b>ملاحظة مهمة:</b> ورقة قايمة المنقولات اللي بيطلعها التطبيق مسودة تنظيمية بين الطرفين، بتتراجع وتتوقع وتتوثّق. الطبع لوحده مش بيخليها مستندًا رسميًا، ولو محتاجين مستندًا رسميًا استشيروا محاميًا مصريًا.</span>
+    </div>
+  </div>
+</section>
+
+<section class="psec psec--wash" id="merchants">
+  <div class="wrap">
+    <div class="psec-head reveal">
+      <p class="pnum">05 — قريبًا</p>
+      <h2>قسم التجار جاي قريبًا</h2>
+      <p class="lede">بنشتغل على جانب التجار: متجر لكل تاجر، منتجات بصور وأسعار، ودليل مرتب بالمحافظة. لسه مش مفتوح، ومفيش تسجيل للتجار دلوقتي. أول ما يبقى جاهز هنعلن هنا.</p>
+    </div>
+    <div class="grid g3">
+      <article class="card reveal"><div class="card-top"><span class="badge">قريبًا</span></div><h3>متجر لكل تاجر</h3><p>بيانات المتجر، القسم، والعروض، في صفحة واحدة.</p></article>
+      <article class="card reveal"><div class="card-top"><span class="badge">قريبًا</span></div><h3>منتجات بصور وأسعار</h3><p>كل منتج بصوره وسعره، وظاهر للعرايس والعروسين.</p></article>
+      <article class="card reveal"><div class="card-top"><span class="badge">قريبًا</span></div><h3>دليل بالمحافظة</h3><p>تدور على اللي قريب منك بدل ما تسأل في الجروبات.</p></article>
     </div>
   </div>
 </section>
